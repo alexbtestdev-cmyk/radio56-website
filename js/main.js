@@ -16,15 +16,9 @@ function colorOf(v){try{return (getComputedStyle(root).getPropertyValue(v)||'').
 function readColors(){for(var k in CVAR){CV[k]=colorOf(CVAR[k]);}}
 var sel='maxima';
 
-var TKEY='r56-theme', storedTheme=null;
-try{storedTheme=window.localStorage.getItem(TKEY);}catch(e){}
-var sysDark=false; try{sysDark=window.matchMedia('(prefers-color-scheme: dark)').matches;}catch(e){}
-var dark=storedTheme?(storedTheme==='dark'):sysDark;
-if(dark){root.setAttribute('data-theme','dark');}
-
 var SEC={
   'about':'--prim','stations':'--sel','geography':'--info','advertisers':'--amber2',
-  'production':'--st-enr','result':'--ok','contacts':'--prim2',
+  'result':'--ok','contacts':'--prim2',
   'rates':'--amber2','packs':'--prim','special':'--ok','network':'--st-enr','terms':'--info'
 };
 var activeSec='';
@@ -34,17 +28,16 @@ function paintAccent(){
   root.style.setProperty('--prog-c',c);
 }
 
-function toast(msg){
-  var box=$('#toasts'); if(!box){return;}
-  var el=doc.createElement('div'); el.className='toast';
-  var dot=doc.createElement('i'), span=doc.createElement('span');
-  span.textContent=msg; el.appendChild(dot); el.appendChild(span); box.appendChild(el);
-  while(box.children.length>4){box.removeChild(box.firstChild);}
-  setTimeout(function(){
-    el.classList.add('out');
-    setTimeout(function(){if(el.parentNode){el.parentNode.removeChild(el);}},animOK()?260:0);
-  },2600);
+/* небо по времени суток — только светлая палитра */
+function setSky(){
+  var h=new Date().getHours();
+  var key=(h>=5&&h<11)?'m':((h>=11&&h<17)?'d':((h>=17&&h<23)?'e':'n'));
+  var L={m:['#FFF6E8','#FFE9C7'],d:['#EAF4FF','#DCEBFA'],e:['#FDEEE4','#EBDCE8'],n:['#E3EAF6','#CFDCEC']};
+  var t=L[key];
+  root.style.setProperty('--skyA',t[0]);
+  root.style.setProperty('--skyB',t[1]);
 }
+guard(function(){readColors();setSky();paintAccent();});
 
 /* reveal */
 var revealItems=[];
@@ -82,30 +75,6 @@ guard(function(){
     });
   },{threshold:.4});
   nodes.forEach(function(el){io.observe(el);});
-});
-
-/* theme + sky */
-function setSky(){
-  var h=new Date().getHours();
-  var key=(h>=5&&h<11)?'m':((h>=11&&h<17)?'d':((h>=17&&h<23)?'e':'n'));
-  var L={m:['#FFF6E8','#FFE9C7'],d:['#EAF4FF','#DCEBFA'],e:['#FDEEE4','#EBDCE8'],n:['#E3EAF6','#CFDCEC']};
-  var D={m:['#241A0E','#1A1408'],d:['#0E2036','#0B2540'],e:['#221426','#150F1E'],n:['#081020','#060B18']};
-  var t=dark?D[key]:L[key];
-  root.style.setProperty('--skyA',t[0]);
-  root.style.setProperty('--skyB',t[1]);
-}
-guard(function(){
-  readColors(); setSky(); paintAccent();
-  var btn=$('#themeBtn'); if(!btn){return;}
-  btn.setAttribute('aria-pressed',dark?'true':'false');
-  btn.addEventListener('click',function(){
-    dark=!dark;
-    if(dark){root.setAttribute('data-theme','dark');}else{root.removeAttribute('data-theme');}
-    btn.setAttribute('aria-pressed',dark?'true':'false');
-    try{window.localStorage.setItem(TKEY,dark?'dark':'light');}catch(e){}
-    setSky(); readColors(); paintAccent();
-    toast(dark?'Тёмная тема включена':'Светлая тема включена');
-  });
 });
 
 /* equalizers — один rAF-цикл */
@@ -332,7 +301,7 @@ guard(function(){
   setInterval(tick,30000);
 });
 
-/* карта — одноразовая прорисовка, без кликов и тостов */
+/* карта — одноразовая прорисовка */
 guard(function(){
   var svg=$('#mapsvg'); if(!svg){return;}
   var paths=$$('.draw',svg);
@@ -355,7 +324,6 @@ guard(function(){
     io.observe(svg);
     setTimeout(function(){if(!svg.classList.contains('drawn')){draw();}},4000);
   }else{draw();}
-  window.__mapDraw=draw;
 });
 
 /* сворачиваемые блоки: десктоп открыт, мобильный закрыт */

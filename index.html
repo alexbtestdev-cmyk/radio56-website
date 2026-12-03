@@ -38,7 +38,7 @@
       "legalName":"ООО «Радио 56»",
       "url":"https://alexbtestdev-cmyk.github.io/radio56-website/",
       "image":"https://alexbtestdev-cmyk.github.io/radio56-website/img/og-cover.jpg",
-      "description":"Медиахолдинг западного Оренбуржья: четыре FM-станции в Бузулуке, Бугуруслане и Сорочинске, более 200 000 человек в зоне вещания. Флагман — «Максима ФМ» с собственным эфиром 24/7 и производством аудиороликов.",
+      "description":"Медиахолдинг западного Оренбуржья: четыре FM-станции в Бузулуке, Бугуруслане и Сорочинске, более 200 000 человек в зоне вещания. Флагман — «Максима ФМ» с собственным эфиром 24/7.",
       "telephone":"+7-922-825-05-50",
       "email":"radio56@bk.ru",
       "foundingDate":"2007",
@@ -56,7 +56,7 @@
     },
     {
       "@type":"RadioStation","@id":"#maxima","name":"Максима ФМ","parentOrganization":{"@id":"#radio56"},
-      "description":"Флагман холдинга и единственная собственная станция: эфир 24/7, локальный контент и городские события. Формат Hot AC. Аудитория 30–60+, ядро 30–45.",
+      "description":"Флагман холдинга и единственная собственная станция: эфир 24/7, своя сетка вещания и свои рекламные блоки. Аудитория 30–60+, ядро 30–45.",
       "areaServed":[{"@type":"City","name":"Бузулук"},{"@type":"City","name":"Сорочинск"}]
     },
     {
@@ -79,6 +79,18 @@
 </script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="mx" viewBox="0 0 124 40">
+<defs><linearGradient id="mxg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F4C81"/><stop offset="1" stop-color="#1E3A8A"/></linearGradient></defs>
+<circle cx="20" cy="20" r="16" fill="url(#mxg)"/>
+<path d="M12.5 21.5 a9.5 9.5 0 0 1 15 0" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M9 17.5 a14.5 14.5 0 0 1 22 0" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" opacity=".75"/>
+<circle cx="20" cy="25" r="3.2" fill="#E8930C"/>
+<text x="42" y="18.5" font-family="Unbounded,Manrope,system-ui,sans-serif" font-weight="800" font-size="13" letter-spacing=".4" fill="#0B2540">МАКСИМА</text>
+<text x="42" y="31" font-family="'JetBrains Mono',Consolas,monospace" font-size="7.5" letter-spacing=".6" fill="#5A7291"><tspan fill="#E8930C" font-weight="700">FM</tspan> 100.2 · 106.6</text>
+</symbol>
+</defs></svg>
+
 <a class="skip" href="#main">К основному содержимому</a>
 <div class="prog" id="prog" aria-hidden="true"></div>
 <div class="amb" aria-hidden="true">
@@ -98,18 +110,13 @@
     <a href="#stations">Станции</a>
     <a href="#geography">География</a>
     <a href="#advertisers">Рекламодателям</a>
-    <a href="#production">Производство</a>
     <a href="#contacts">Контакты</a>
   </nav>
   <div class="nright">
-    <a class="btn bp sm ncta" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8">Заказать расчёт</a>
+    <a class="btn bp sm ncta" href="#contacts">Связаться с нами</a>
     <a class="pbtn" href="tel:+79228250550" aria-label="Позвонить: 8 922 825-05-50">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a12.5 12.5 0 0 0 6 6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>
     </a>
-    <button class="tbtn" id="themeBtn" type="button" aria-label="Переключить тему" aria-pressed="false">
-      <svg class="sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.4"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg>
-      <svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.6 14.6A8.8 8.8 0 0 1 9.4 3.4a9.3 9.3 0 1 0 11.2 11.2Z"/></svg>
-    </button>
     <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
   </div>
 </header>
@@ -119,8 +126,7 @@
   <a class="dl" href="#stations">Станции <span>02</span></a>
   <a class="dl" href="#geography">География <span>03</span></a>
   <a class="dl" href="#advertisers">Рекламодателям <span>04</span></a>
-  <a class="dl" href="#production">Производство <span>05</span></a>
-  <a class="dl" href="#contacts">Контакты <span>06</span></a>
+  <a class="dl" href="#contacts">Контакты <span>05</span></a>
   <a class="dl" href="price.html">Прайс-лист <span>→</span></a>
   <a class="btn ba" href="tel:+79228250550">📞 8&nbsp;922&nbsp;825-05-50</a>
 </div>
@@ -146,7 +152,7 @@
         </div>
         <div class="hcta ent" style="--d:600ms">
           <a class="btn bp cta-pick" href="#stations">Выбрать станцию</a>
-          <a class="btn bg cta-calc" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8">Заказать расчёт кампании</a>
+          <a class="btn bg cta-calc" href="#contacts">Связаться с нами</a>
         </div>
       </div>
 
@@ -161,16 +167,16 @@
           <div class="needle" id="needle" aria-hidden="true"><i class="nbar"></i></div>
         </div>
         <div class="keys">
-          <button class="key on" type="button" data-st="maxima" style="--c:var(--st-max)"><img class="station-logo key-logo" src="img/logos/logo-maxima.webp" width="80" height="40" alt="" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><i style="display:none"></i><span><b>Максима ФМ</b><em>Собственный эфир 24/7</em></span></button>
-          <button class="key" type="button" data-st="humor" style="--c:var(--st-hum)"><img class="station-logo key-logo" src="img/logos/logo-humor.webp" width="80" height="40" alt="" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><i style="display:none"></i><span><b>Юмор ФМ</b><em>Сетевая · 3 города</em></span></button>
-          <button class="key" type="button" data-st="energy" style="--c:var(--st-enr)"><img class="station-logo key-logo" src="img/logos/logo-energy.webp" width="80" height="40" alt="" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><i style="display:none"></i><span><b>Energy ФМ</b><em>Сетевая · 3 города</em></span></button>
-          <button class="key" type="button" data-st="iskatel" style="--c:var(--st-isk)"><img class="station-logo key-logo" src="img/logos/logo-iskatel.webp" width="80" height="40" alt="" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><i style="display:none"></i><span><b>Искатель</b><em>Сетевая · Бузулук</em></span></button>
+          <button class="key on" type="button" data-st="maxima" style="--c:var(--st-max)"><span class="lbox lbox-key"><svg class="t-max" viewBox="0 0 124 40" aria-hidden="true"><use href="#mx"/></svg></span><span><b>Максима ФМ</b><em>Собственный эфир 24/7</em></span></button>
+          <button class="key" type="button" data-st="humor" style="--c:var(--st-hum)"><span class="lbox lbox-key"><img class="station-logo t-hum" src="img/logos/logo-humor.webp" alt="" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">Ю</span></span><span><b>Юмор ФМ</b><em>Сетевая · 3 города</em></span></button>
+          <button class="key" type="button" data-st="energy" style="--c:var(--st-enr)"><span class="lbox lbox-key"><img class="station-logo t-enr" src="img/logos/logo-energy.webp" alt="" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">E</span></span><span><b>Energy ФМ</b><em>Сетевая · 3 города</em></span></button>
+          <button class="key" type="button" data-st="iskatel" style="--c:var(--st-isk)"><span class="lbox lbox-key"><img class="station-logo t-isk" src="img/logos/logo-iskatel.webp" alt="" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">И</span></span><span><b>Искатель</b><em>Сетевая · Бузулук</em></span></button>
         </div>
         <p class="hint">Листайте шкалу или нажмите на название — станция подсветится, полное досье ниже.</p>
 
         <div class="doss on" data-d="maxima" style="--c:var(--st-max)">
           <div class="dtop">
-            <img class="station-logo dlogo" src="img/logos/logo-maxima.webp" width="110" height="44" alt="Максима ФМ" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="dbadge" style="display:none">М</span>
+            <span class="lbox lbox-doss"><svg class="t-max" viewBox="0 0 124 40" role="img" aria-label="Максима ФМ"><use href="#mx"/></svg></span>
             <span class="dname">МАКСИМА ФМ</span><span class="dtag">Собственный эфир 24/7</span>
           </div>
           <p class="dsl">«Твоя музыка. Твой город. Твоя Максима.»</p>
@@ -185,7 +191,7 @@
 
         <div class="doss" data-d="humor" style="--c:var(--st-hum)">
           <div class="dtop">
-            <img class="station-logo dlogo" src="img/logos/logo-humor.webp" width="110" height="44" alt="Юмор ФМ" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="dbadge" style="display:none">Ю</span>
+            <span class="lbox lbox-doss"><img class="station-logo t-hum" src="img/logos/logo-humor.webp" alt="Юмор ФМ" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">Ю</span></span>
             <span class="dname">ЮМОР ФМ</span><span class="dtag">Сетевая · 3 города</span>
           </div>
           <p class="dsl">Первая юмористическая радиостанция России. Дарим позитив уже более 20 лет.</p>
@@ -200,7 +206,7 @@
 
         <div class="doss" data-d="energy" style="--c:var(--st-enr)">
           <div class="dtop">
-            <img class="station-logo dlogo" src="img/logos/logo-energy.webp" width="110" height="44" alt="Energy ФМ" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="dbadge" style="display:none">E</span>
+            <span class="lbox lbox-doss"><img class="station-logo t-enr" src="img/logos/logo-energy.webp" alt="Energy ФМ" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">E</span></span>
             <span class="dname">ENERGY ФМ</span><span class="dtag">Сетевая · 3 города</span>
           </div>
           <p class="dsl">Только лучшая музыка! (Hit Music Only)</p>
@@ -215,7 +221,7 @@
 
         <div class="doss" data-d="iskatel" style="--c:var(--st-isk)">
           <div class="dtop">
-            <img class="station-logo dlogo" src="img/logos/logo-iskatel.webp" width="110" height="44" alt="Искатель" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="dbadge" style="display:none">И</span>
+            <span class="lbox lbox-doss"><img class="station-logo t-isk" src="img/logos/logo-iskatel.webp" alt="Искатель" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">И</span></span>
             <span class="dname">ИСКАТЕЛЬ</span><span class="dtag">Сетевая · Бузулук</span>
           </div>
           <p class="dsl">«Бороться и искать, найти и не сдаваться.»</p>
@@ -281,9 +287,8 @@
       </div>
       <div data-rv style="--i:1">
         <div class="tline" style="margin-top:0">
-          <div class="tl"><span class="tlk">Сегодня</span><div class="tlv"><b>Собственный эфир 24/7</b><p>«Максима ФМ» — собственный эфир, локальный контент, городские события и оперативные интеграции.</p></div></div>
+          <div class="tl"><span class="tlk">Сегодня</span><div class="tlv"><b>Собственный эфир 24/7</b><p>«Максима ФМ» — сетку и рекламные блоки формируем сами, без федеральной сетки.</p></div></div>
           <div class="tl"><span class="tlk">Портфель</span><div class="tlv"><b>Своя станция и три сетевые</b><p>«Максима ФМ» — собственное вещание. Юмор ФМ, Energy ФМ и Искатель — сетевые станции с федеральным контентом.</p></div></div>
-          <div class="tl"><span class="tlk">Цикл</span><div class="tlv"><b>Производство «под ключ»</b><p>Сценарий, дикторы, монтаж и мастеринг под формат каждой станции.</p></div></div>
           <div class="tl"><span class="tlk">Документы</span><div class="tlv"><b>Работаем официально</b><p>Договор, счёт и закрывающие документы для юрлиц и ИП; лицензия Роскомнадзора на вещание.</p></div></div>
         </div>
       </div>
@@ -302,16 +307,17 @@
     <div class="stlay">
       <div class="strail" id="strail" role="tablist" aria-label="Станции холдинга">
         <span class="rail-ind" id="railInd" aria-hidden="true"></span>
-        <button class="stb on" type="button" role="tab" id="tab-maxima" aria-controls="panel-maxima" data-st="maxima" style="--c:var(--st-max)" aria-selected="true" tabindex="0"><img class="station-logo st-logo" src="img/logos/logo-maxima.webp" width="92" height="44" alt="" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">М</span><span class="stbt"><b>МАКСИМА ФМ</b><span>Собственный эфир 24/7</span></span></button>
-        <button class="stb" type="button" role="tab" id="tab-humor" aria-controls="panel-humor" data-st="humor" style="--c:var(--st-hum)" aria-selected="false" tabindex="-1"><img class="station-logo st-logo" src="img/logos/logo-humor.webp" width="92" height="44" alt="" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">Ю</span><span class="stbt"><b>ЮМОР ФМ</b><span>Сетевая · 3 города</span></span></button>
-        <button class="stb" type="button" role="tab" id="tab-energy" aria-controls="panel-energy" data-st="energy" style="--c:var(--st-enr)" aria-selected="false" tabindex="-1"><img class="station-logo st-logo" src="img/logos/logo-energy.webp" width="92" height="44" alt="" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">E</span><span class="stbt"><b>ENERGY ФМ</b><span>Сетевая · 3 города</span></span></button>
-        <button class="stb" type="button" role="tab" id="tab-iskatel" aria-controls="panel-iskatel" data-st="iskatel" style="--c:var(--st-isk)" aria-selected="false" tabindex="-1"><img class="station-logo st-logo" src="img/logos/logo-iskatel.webp" width="92" height="44" alt="" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">И</span><span class="stbt"><b>ИСКАТЕЛЬ</b><span>Сетевая · Бузулук</span></span></button>
+        <button class="stb on" type="button" role="tab" id="tab-maxima" aria-controls="panel-maxima" data-st="maxima" style="--c:var(--st-max)" aria-selected="true" tabindex="0"><span class="lbox lbox-rail"><svg class="t-max" viewBox="0 0 124 40" aria-hidden="true"><use href="#mx"/></svg></span><span class="stbt"><b>МАКСИМА ФМ</b><span>Собственный эфир 24/7</span></span></button>
+        <button class="stb" type="button" role="tab" id="tab-humor" aria-controls="panel-humor" data-st="humor" style="--c:var(--st-hum)" aria-selected="false" tabindex="-1"><span class="lbox lbox-rail"><img class="station-logo t-hum" src="img/logos/logo-humor.webp" alt="" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">Ю</span></span><span class="stbt"><b>ЮМОР ФМ</b><span>Сетевая · 3 города</span></span></button>
+        <button class="stb" type="button" role="tab" id="tab-energy" aria-controls="panel-energy" data-st="energy" style="--c:var(--st-enr)" aria-selected="false" tabindex="-1"><span class="lbox lbox-rail"><img class="station-logo t-enr" src="img/logos/logo-energy.webp" alt="" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">E</span></span><span class="stbt"><b>ENERGY ФМ</b><span>Сетевая · 3 города</span></span></button>
+        <button class="stb" type="button" role="tab" id="tab-iskatel" aria-controls="panel-iskatel" data-st="iskatel" style="--c:var(--st-isk)" aria-selected="false" tabindex="-1"><span class="lbox lbox-rail"><img class="station-logo t-isk" src="img/logos/logo-iskatel.webp" alt="" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">И</span></span><span class="stbt"><b>ИСКАТЕЛЬ</b><span>Сетевая · Бузулук</span></span></button>
       </div>
       <div>
+        <!-- MAXIMA -->
         <div class="panel on" data-p="maxima" id="panel-maxima" role="tabpanel" aria-labelledby="tab-maxima" style="--c:var(--st-max)">
           <div class="shero">
             <div class="shero-top">
-              <img class="station-logo slogo" src="img/logos/logo-maxima.webp" width="130" height="48" alt="Максима ФМ" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">М</span>
+              <span class="lbox lbox-shero"><svg class="t-max" viewBox="0 0 124 40" role="img" aria-label="Максима ФМ"><use href="#mx"/></svg></span>
               <span class="dtag">Флагман · собственный эфир 24/7</span>
             </div>
             <h3>МАКСИМА ФМ</h3>
@@ -320,26 +326,26 @@
           </div>
           <div class="scols">
             <div class="sbox" style="--i:0">
-              <h4>Формат · Hot AC</h4>
-              <p>Выверенный годами баланс ностальгии и современности: золотые хиты 90-х и 00-х, актуальная поп-музыка, русский рок и гитарная классика. Живой, аутентичный звук.</p>
-              <div class="tags"><span class="stag">Хиты 90-х и 00-х</span><span class="stag">Актуальная поп-музыка</span><span class="stag">Русский рок</span><span class="stag">Гитарная классика</span></div>
+              <h4>Что звучит в эфире</h4>
+              <p>Знакомые хиты 90-х и 2000-х, свежая поп-музыка и русский рок. Музыка, которую узнают с первых секунд и не переключают.</p>
+              <div class="tags"><span class="stag">Хиты 90-х и 00-х</span><span class="stag">Свежая поп-музыка</span><span class="stag">Русский рок</span><span class="stag">Гитарная классика</span></div>
             </div>
             <div class="sbox" style="--i:1">
               <h4>Аудитория</h4>
-              <p>30–60+ лет (ядро 30–45). Ценители живого звука и локального контента: автомобилисты, офисные сотрудники и семьи, которые доверяют «своему» радио.</p>
+              <p>30–60+ лет (ядро 30–45). Автомобилисты, офисные сотрудники и семьи, которые доверяют «своему» радио.</p>
               <p style="margin-top:10px"><b style="color:var(--ink)">Кому подходит:</b> локальные услуги, магазины, кафе, недвижимость, городские события.</p>
             </div>
           </div>
           <div class="excl">
             <div class="et">◆ Только у «Максимы»</div>
             <ul>
-              <li><b>Собственный эфир 24/7</b> — единственная станция холдинга, где мы полностью управляем сеткой и контентом.</li>
-              <li>Рубрика <b>«Максима Ньюз»</b> (30–60 сек) — нативная реклама, спецрепортажи и PR-интеграции.</li>
-              <li><b>Локальный контент</b> — местные новости Бузулука и Сорочинска, оперативные включения с городских событий.</li>
+              <li><b>Своя сетка вещания.</b> Рекламный блок ставим в нужное время, а не подстраиваемся под федеральную сетку.</li>
+              <li><b>Три блока в час</b> — :10, :30 и :50. Чаще, чем на любой сетевой станции холдинга: больше контактов с одним слушателем.</li>
+              <li><b>Своя студия.</b> Ролик пишем и сводим сами, под звучание именно этой станции.</li>
             </ul>
           </div>
           <details class="fold viz" open>
-            <summary>Эфирный час и графики</summary>
+            <summary>Эфирный час и аудитория</summary>
             <div class="sviz">
               <div class="cc clockcard" style="--i:0">
                 <h5>Эфирный час · рекламные блоки <span class="nowbadge" hidden>Сейчас блок</span></h5>
@@ -360,23 +366,22 @@
                 </div>
               </div>
               <div class="cc" style="--i:1">
-                <h5>Частота контакта</h5>
-                <div class="bars">
-                  <div><div class="bl"><span>Блоков в час</span><b>3</b></div><div class="bt"><div class="bf" style="--w:100%;--bc:var(--c)"></div></div></div>
-                  <div><div class="bl"><span>Городов вещания</span><b>2</b></div><div class="bt"><div class="bf" style="--w:66%;--bc:var(--c)"></div></div></div>
-                  <div><div class="bl"><span>Собственный эфир</span><b>24/7</b></div><div class="bt"><div class="bf" style="--w:100%;--bc:var(--c)"></div></div></div>
-                </div>
-                <p class="cnote">Единственная станция холдинга с полностью собственным вещанием и оперативными интеграциями.</p>
+                <h5>Возраст аудитории</h5>
+                <div class="agetop"><span>Диапазон <b>30–60+</b></span><span>Ядро <b>30–45</b></span></div>
+                <div class="agetrack"><span class="agespan" style="--l:22.2%;--w:66.7%"></span><span class="agecore" style="--l:22.2%;--w:33.4%"></span></div>
+                <div class="agescale"><span>20</span><span>35</span><span>50</span><span>65</span></div>
+                <p class="cnote">2 города · мужчины и женщины</p>
               </div>
             </div>
           </details>
           <div class="sact"><a class="btn ba" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%E2%80%94%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D0%B0%20%D0%A4%D0%9C">Заказать расчёт с этой станцией</a></div>
         </div>
 
+        <!-- HUMOR -->
         <div class="panel" data-p="humor" id="panel-humor" role="tabpanel" aria-labelledby="tab-humor" style="--c:var(--st-hum)">
           <div class="shero">
             <div class="shero-top">
-              <img class="station-logo slogo" src="img/logos/logo-humor.webp" width="130" height="48" alt="Юмор ФМ" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">Ю</span>
+              <span class="lbox lbox-shero"><img class="station-logo t-hum" src="img/logos/logo-humor.webp" alt="Юмор ФМ" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">Ю</span></span>
               <span class="dtag">Сетевая станция · 3 города</span>
             </div>
             <h3>ЮМОР ФМ</h3>
@@ -385,8 +390,8 @@
           </div>
           <div class="scols">
             <div class="sbox" style="--i:0">
-              <h4>Формат</h4>
-              <p>Развлекательно-музыкальный: 60% популярной отечественной музыки последних 25 лет + 40% юмора — от классики жанра до современного стендапа.</p>
+              <h4>Что звучит в эфире</h4>
+              <p>60% популярной отечественной музыки последних 25 лет и 40% юмора — от классики жанра до современного стендапа.</p>
               <div class="tags"><span class="stag">Скетч-шоу</span><span class="stag">Забавные истории</span><span class="stag">Пародии на рекламу</span><span class="stag">«Шутки Шоу»</span><span class="stag">«Ильф, Петров и Бурунов!»</span><span class="stag">«Нереклама»</span></div>
             </div>
             <div class="sbox" style="--i:1">
@@ -403,26 +408,9 @@
             </ul>
           </div>
           <details class="fold viz" open>
-            <summary>Эфирный час и графики</summary>
+            <summary>Эфирный час и аудитория</summary>
             <div class="sviz">
-              <div class="cc" style="--i:0">
-                <h5>Структура эфира</h5>
-                <div class="mixbar"><span style="width:60%;background:var(--c)">60%</span><span style="width:40%;background:var(--amber2)">40%</span></div>
-                <div class="lgd">
-                  <div class="lg" style="--lc:var(--c)"><i></i>Отечественная музыка<b>60%</b></div>
-                  <div class="lg" style="--lc:var(--amber2)"><i></i>Юмор и скетчи<b>40%</b></div>
-                </div>
-              </div>
-              <div class="cc" style="--i:1">
-                <h5>Пол аудитории</h5>
-                <div class="mixbar"><span style="width:55%;background:var(--info)">55%</span><span style="width:45%;background:var(--st-enr)">45%</span></div>
-                <div class="lgd">
-                  <div class="lg" style="--lc:var(--info)"><i></i>Мужчины<b>55%</b></div>
-                  <div class="lg" style="--lc:var(--st-enr)"><i></i>Женщины<b>45%</b></div>
-                </div>
-                <p class="cnote">Сбалансированная семейная аудитория — широкий охват для ритейла.</p>
-              </div>
-              <div class="cc clockcard" style="--i:2">
+              <div class="cc clockcard" style="--i:0">
                 <h5>Эфирный час · рекламные блоки <span class="nowbadge" hidden>Сейчас блок</span></h5>
                 <div class="clk">
                   <svg class="clock" width="118" height="118" viewBox="0 0 118 118" data-blocks="10,40" aria-hidden="true">
@@ -439,15 +427,23 @@
                   </div>
                 </div>
               </div>
+              <div class="cc" style="--i:1">
+                <h5>Возраст аудитории</h5>
+                <div class="agetop"><span>Диапазон <b>25–55</b></span><span>Ядро <b>30–50</b></span></div>
+                <div class="agetrack"><span class="agespan" style="--l:11.1%;--w:66.7%"></span><span class="agecore" style="--l:22.2%;--w:44.5%"></span></div>
+                <div class="agescale"><span>20</span><span>35</span><span>50</span><span>65</span></div>
+                <p class="cnote">3 города · 55% мужчины / 45% женщины</p>
+              </div>
             </div>
           </details>
           <div class="sact"><a class="btn ba" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%E2%80%94%20%D0%AE%D0%BC%D0%BE%D1%80%20%D0%A4%D0%9C">Заказать расчёт с этой станцией</a></div>
         </div>
 
+        <!-- ENERGY -->
         <div class="panel" data-p="energy" id="panel-energy" role="tabpanel" aria-labelledby="tab-energy" style="--c:var(--st-enr)">
           <div class="shero">
             <div class="shero-top">
-              <img class="station-logo slogo" src="img/logos/logo-energy.webp" width="130" height="48" alt="Energy ФМ" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">E</span>
+              <span class="lbox lbox-shero"><img class="station-logo t-enr" src="img/logos/logo-energy.webp" alt="Energy ФМ" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">E</span></span>
               <span class="dtag">Сетевая станция · 3 города</span>
             </div>
             <h3>ENERGY ФМ</h3>
@@ -456,8 +452,8 @@
           </div>
           <div class="scols">
             <div class="sbox" style="--i:0">
-              <h4>Формат</h4>
-              <p>Современная музыкальная станция для молодых взрослых: лучшие мировые и отечественные хиты, динамичные эфирные шоу, интерактивы со слушателями.</p>
+              <h4>Что звучит в эфире</h4>
+              <p>Лучшие мировые и отечественные хиты, динамичные эфирные шоу и интерактивы со слушателями. Станция для молодых взрослых.</p>
               <div class="tags"><span class="stag">Мировые хиты</span><span class="stag">Отечественные хиты</span><span class="stag">Эфирные шоу</span><span class="stag">Интерактивы</span></div>
             </div>
             <div class="sbox" style="--i:1">
@@ -474,18 +470,9 @@
             </ul>
           </div>
           <details class="fold viz" open>
-            <summary>Эфирный час и графики</summary>
+            <summary>Эфирный час и аудитория</summary>
             <div class="sviz">
-              <div class="cc" style="--i:0">
-                <h5>Профиль аудитории</h5>
-                <div class="bars">
-                  <div><div class="bl"><span>Ядро аудитории</span><b>25 лет</b></div><div class="bt"><div class="bf" style="--w:56%;--bc:var(--c)"></div></div></div>
-                  <div><div class="bl"><span>Верхняя граница</span><b>45 лет</b></div><div class="bt"><div class="bf" style="--w:100%;--bc:var(--c)"></div></div></div>
-                  <div><div class="bl"><span>Городов вещания</span><b>3</b></div><div class="bt"><div class="bf" style="--w:75%;--bc:var(--c)"></div></div></div>
-                </div>
-                <p class="cnote">Самая молодая аудитория портфеля: тренды, движение, покупки «здесь и сейчас».</p>
-              </div>
-              <div class="cc clockcard" style="--i:1">
+              <div class="cc clockcard" style="--i:0">
                 <h5>Эфирный час · рекламные блоки <span class="nowbadge" hidden>Сейчас блок</span></h5>
                 <div class="clk">
                   <svg class="clock" width="118" height="118" viewBox="0 0 118 118" data-blocks="15,40" aria-hidden="true">
@@ -502,15 +489,23 @@
                   </div>
                 </div>
               </div>
+              <div class="cc" style="--i:1">
+                <h5>Возраст аудитории</h5>
+                <div class="agetop"><span>Диапазон <b>25–45</b></span><span>Ядро <b>25</b></span></div>
+                <div class="agetrack"><span class="agespan" style="--l:11.1%;--w:44.5%"></span><span class="agepin" style="--l:11.1%"></span></div>
+                <div class="agescale"><span>20</span><span>35</span><span>50</span><span>65</span></div>
+                <p class="cnote">3 города · самая молодая аудитория портфеля</p>
+              </div>
             </div>
           </details>
           <div class="sact"><a class="btn ba" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%E2%80%94%20Energy%20%D0%A4%D0%9C">Заказать расчёт с этой станцией</a></div>
         </div>
 
+        <!-- ISKATEL -->
         <div class="panel" data-p="iskatel" id="panel-iskatel" role="tabpanel" aria-labelledby="tab-iskatel" style="--c:var(--st-isk)">
           <div class="shero">
             <div class="shero-top">
-              <img class="station-logo slogo" src="img/logos/logo-iskatel.webp" width="130" height="48" alt="Искатель" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">И</span>
+              <span class="lbox lbox-shero"><img class="station-logo t-isk" src="img/logos/logo-iskatel.webp" alt="Искатель" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="stlet" style="display:none">И</span></span>
               <span class="dtag">Сетевая станция · Бузулук</span>
             </div>
             <h3>ИСКАТЕЛЬ</h3>
@@ -519,13 +514,13 @@
           </div>
           <div class="scols">
             <div class="sbox" style="--i:0">
-              <h4>Формат</h4>
-              <p>Баланс музыки и смыслов: 65% музыки (отечественный рок 70–00-х, западный поп-рок 60–90-х, авторская песня) + 35% познавательных программ.</p>
+              <h4>Что звучит в эфире</h4>
+              <p>65% музыки со смыслом — отечественный рок 70–00-х, западный поп-рок 60–90-х, авторская песня — и 35% познавательных программ.</p>
               <div class="tags"><span class="stag">Отечественный рок</span><span class="stag">Западный поп-рок</span><span class="stag">Авторская песня</span><span class="stag">Познавательные программы</span></div>
             </div>
             <div class="sbox" style="--i:1">
               <h4>Аудитория · золотой сегмент</h4>
-              <p>Мужчины 25–45 лет: руководители и специалисты с высоким доходом и высшим образованием. Интересы: бизнес, автомобили, спорт, путешествия, охота и рыбалка, мототуризм.</p>
+              <p>Мужчины 25–45 лет: руководители 38%, специалисты 33%, доход выше среднего 55%, высшее образование 60%. Интересы: бизнес, авто, спорт, путешествия, охота и рыбалка.</p>
               <p style="margin-top:10px"><b style="color:var(--ink)">Кому подходит:</b> авто, недвижимость, деловые услуги, строительство, туризм, премиум-сегмент.</p>
             </div>
           </div>
@@ -537,26 +532,9 @@
             </ul>
           </div>
           <details class="fold viz" open>
-            <summary>Эфирный час и графики</summary>
+            <summary>Эфирный час и аудитория</summary>
             <div class="sviz">
-              <div class="cc" style="--i:0">
-                <h5>Структура эфира</h5>
-                <div class="mixbar"><span style="width:65%;background:var(--c)">65%</span><span style="width:35%;background:var(--amber2)">35%</span></div>
-                <div class="lgd">
-                  <div class="lg" style="--lc:var(--c)"><i></i>Музыка<b>65%</b></div>
-                  <div class="lg" style="--lc:var(--amber2)"><i></i>Познавательные программы<b>35%</b></div>
-                </div>
-              </div>
-              <div class="cc" style="--i:1">
-                <h5>Портрет «золотого сегмента»</h5>
-                <div class="bars">
-                  <div><div class="bl"><span>Руководители</span><b>38%</b></div><div class="bt"><div class="bf" style="--w:38%;--bc:var(--c)"></div></div></div>
-                  <div><div class="bl"><span>Специалисты</span><b>33%</b></div><div class="bt"><div class="bf" style="--w:33%;--bc:var(--info)"></div></div></div>
-                  <div><div class="bl"><span>Доход высокий и выше среднего</span><b>55%</b></div><div class="bt"><div class="bf" style="--w:55%;--bc:var(--ok)"></div></div></div>
-                  <div><div class="bl"><span>Высшее образование</span><b>60%</b></div><div class="bt"><div class="bf" style="--w:60%;--bc:var(--amber2)"></div></div></div>
-                </div>
-              </div>
-              <div class="cc clockcard" style="--i:2">
+              <div class="cc clockcard" style="--i:0">
                 <h5>Эфирный час · рекламные блоки <span class="nowbadge" hidden>Сейчас блок</span></h5>
                 <div class="clk">
                   <svg class="clock" width="118" height="118" viewBox="0 0 118 118" data-blocks="19,45" aria-hidden="true">
@@ -573,6 +551,13 @@
                   </div>
                 </div>
               </div>
+              <div class="cc" style="--i:1">
+                <h5>Возраст аудитории</h5>
+                <div class="agetop"><span>Диапазон <b>25–45</b></span></div>
+                <div class="agetrack"><span class="agespan" style="--l:11.1%;--w:44.5%"></span></div>
+                <div class="agescale"><span>20</span><span>35</span><span>50</span><span>65</span></div>
+                <p class="cnote">1 город · мужчины</p>
+              </div>
             </div>
           </details>
           <div class="sact"><a class="btn ba" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%E2%80%94%20%D0%98%D1%81%D0%BA%D0%B0%D1%82%D0%B5%D0%BB%D1%8C">Заказать расчёт с этой станцией</a></div>
@@ -588,13 +573,13 @@
     <div class="shead" data-rv>
       <span class="eyebrow">География вещания</span>
       <h2 class="h2">Три города и соседние районы — <span class="acc">девять FM-частот</span></h2>
-      <p class="lead">Уверенный приём — около 40 км вокруг передатчика. На схеме — города, населённые пункты и основная трасса: видно, где приём уверенный, а где зависит от рельефа и погоды.</p>
+      <p class="lead">Уверенный приём — около 40 км вокруг передатчика. На схеме — города, населённые пункты и трасса Самара — Оренбург.</p>
     </div>
     <div class="mgrid">
       <div data-rv>
         <div class="mframe">
           <div class="mhead"><span class="plate">Схема покрытия · западное Оренбуржье</span><span class="plate">зоны ≈ 40 км</span></div>
-          <svg class="msvg" id="mapsvg" width="720" height="620" viewBox="0 0 720 620" role="img" aria-label="Схема зон вещания: Бугуруслан севернее Бузулука и стоит отдельно, Сорочинск юго-восточнее, зоны Бузулука и Сорочинска пересекаются">
+          <svg class="msvg" id="mapsvg" width="720" height="620" viewBox="0 0 720 620" role="img" aria-label="Схема зон вещания: Бугуруслан севернее Бузулука, Сорочинск юго-восточнее, зоны Бузулука и Сорочинска пересекаются; трасса Самара — Оренбург проходит через Бузулук, Тоцкое, Сорочинск и Новосергиевку">
             <g class="gridl"><line x1="90" y1="0" x2="90" y2="620"/><line x1="180" y1="0" x2="180" y2="620"/><line x1="270" y1="0" x2="270" y2="620"/><line x1="360" y1="0" x2="360" y2="620"/><line x1="450" y1="0" x2="450" y2="620"/><line x1="540" y1="0" x2="540" y2="620"/><line x1="630" y1="0" x2="630" y2="620"/><line x1="0" y1="103" x2="720" y2="103"/><line x1="0" y1="206" x2="720" y2="206"/><line x1="0" y1="310" x2="720" y2="310"/><line x1="0" y1="413" x2="720" y2="413"/><line x1="0" y1="516" x2="720" y2="516"/></g>
             <text class="tiny" x="20" y="24">ЗОНЫ ПОКРЫТИЯ ≈ 40 КМ</text>
             <text class="tiny reg" x="700" y="36" text-anchor="end">ОРЕНБУРГСКАЯ ОБЛ.</text>
@@ -607,10 +592,9 @@
             <path class="bnd" d="M288,0 C275,40 262,60 263,88 C264,120 250,130 247,155 C230,200 195,215 188,247 C182,280 178,300 180,322 C182,350 188,362 192,380 C205,420 222,440 230,472 C240,510 244,520 247,547 L252,620"/>
             <text class="tiny" x="16" y="210">граница с Самарской обл.</text>
 
-            <path class="hway draw" d="M140,0 C200,70 280,95 303,127 C325,165 262,255 280,320 C296,368 312,374 338,378 C368,383 378,393 400,398 C480,418 570,478 668,556"/>
+            <path class="hway draw" d="M90,140 C150,180 225,255 280,320 C300,350 316,368 338,378 C362,386 380,392 400,398 C432,420 464,462 492,492 C548,540 620,574 690,600"/>
 
             <g class="lyr-small">
-              <text class="tiny" x="452" y="452">основная трасса</text>
               <g><circle class="vdot inz" cx="284" cy="342" r="3.4"/><text class="vname inz" x="292" y="346">Красногвардеец</text></g>
               <g><circle class="vdot edge" cx="238" cy="390" r="3.4"/><text class="vname edge" x="246" y="406">Курманаевка</text></g>
               <g><circle class="vdot edge" cx="338" cy="378" r="3.4"/><text class="vname edge" x="346" y="382">Тоцкое</text></g>
@@ -631,10 +615,10 @@
             </g>
 
             <g class="dirg">
-              <path class="dirline" d="M110,80 L80,50"/><path class="dirhead" d="M80,50 l11,2 l-2,11 z"/>
-              <text class="dir" x="116" y="85">Самара</text>
-              <path class="dirline" d="M562,566 L594,598"/><path class="dirhead" d="M594,598 l-11,-2 l2,-11 z"/>
-              <text class="dir" x="556" y="562" text-anchor="end">Оренбург</text>
+              <path class="dirline" d="M104,132 L74,102"/><path class="dirhead" d="M74,102 l11,2 l-2,11 z"/>
+              <text class="dir" x="112" y="126">Самара</text>
+              <path class="dirline" d="M640,566 L672,596"/><path class="dirhead" d="M672,596 l-11,-2 l2,-11 z"/>
+              <text class="dir" x="634" y="562" text-anchor="end">Оренбург</text>
             </g>
 
             <g class="scaleg">
@@ -649,10 +633,10 @@
             <span><i style="background:var(--amber2);width:7px;height:7px"></i>на границе</span>
             <span><i style="background:var(--ink3);width:7px;height:7px"></i>вне зоны</span>
             <span><i style="background:color-mix(in srgb,var(--prim) 16%,transparent);border:1px dashed var(--prim)"></i>зона ≈ 40 км</span>
-            <span><i style="background:var(--amber2);height:3px;border-radius:2px"></i>основная трасса</span>
+            <span><i style="background:var(--amber2);height:3px;border-radius:2px"></i>трасса Самара — Оренбург</span>
           </div>
         </div>
-        <div class="mnote"><span>⚠</span><span>На краях зон и в низинах приём зависит от рельефа и погоды. Курманаевка и Тоцкое — пограничные точки: Тоцкое уверенно принимает Сорочинск, бузулукский сигнал там неустойчив. Если ваша точка критична — проверим приём на месте до договора.</span></div>
+        <div class="mnote"><span>⚠</span><span>На краях зон и в низинах приём зависит от рельефа.</span></div>
       </div>
       <div data-rv style="--i:1">
         <div class="ccards">
@@ -672,15 +656,6 @@
             <div class="ccf"><span class="cf" style="--c:var(--st-hum)"><i></i>102.9 Юмор</span><span class="cf" style="--c:var(--st-enr)"><i></i>106.1 Energy</span><span class="cf" style="--c:var(--st-max)"><i></i>106.6 Максима</span></div>
           </div>
         </div>
-        <div class="pchart">
-          <h5>Охват с учётом районов (оценка)</h5>
-          <div class="bars">
-            <div><div class="bl"><span>Бузулук + районы</span><b>≈ 117 000</b></div><div class="bt"><div class="bf" style="--w:100%;--bc:var(--prim)"></div></div></div>
-            <div><div class="bl"><span>Бугуруслан + районы</span><b>≈ 63 000</b></div><div class="bt"><div class="bf" style="--w:54%;--bc:var(--amber2)"></div></div></div>
-            <div><div class="bl"><span>Сорочинск + районы</span><b>≈ 52 000</b></div><div class="bt"><div class="bf" style="--w:44%;--bc:var(--st-isk)"></div></div></div>
-          </div>
-          <p class="cnote">Зоны частично пересекаются, поэтому охват холдинга — более 200&nbsp;000, а не сумма по городам.</p>
-        </div>
       </div>
     </div>
   </div>
@@ -692,7 +667,7 @@
     <div class="shead" data-rv>
       <span class="eyebrow">Рекламодателям</span>
       <h2 class="h2">Рекламные <span class="acc">возможности</span></h2>
-      <p class="lead">Прайс-лист действует с 1 апреля 2026 г. Все цены — без НДС.</p>
+      <p class="lead">Прайс-лист действует с 1 апреля 2026 г. Все цены — без НДС и не являются публичной офертой.</p>
     </div>
 
     <div data-rv>
@@ -755,27 +730,6 @@
   </div>
 </section>
 
-<!-- PRODUCTION -->
-<section class="sec" id="production" style="--sec:var(--st-enr)">
-  <div class="wrap">
-    <div class="shead" data-rv>
-      <span class="eyebrow">Производство</span>
-      <h2 class="h2">Полный цикл: от идеи <span class="acc">до выхода в эфир</span></h2>
-      <p class="lead">Собственная студия звукозаписи, дикторы, монтаж и мастеринг под формат станции.</p>
-    </div>
-    <div class="svc one">
-      <div class="svcc" style="--sv:var(--prim)" data-rv>
-        <div class="ic">🎙️</div>
-        <div class="txt">
-          <h4>Изготовление аудиоролика под ключ</h4>
-          <p>Сценарий, дикторы, монтаж и мастеринг под эфирный тракт станции.</p>
-        </div>
-        <div class="svcp">от 6&nbsp;000&nbsp;₽</div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- RESULT -->
 <section class="sec alt" id="result" style="--sec:var(--ok)">
   <div class="wrap">
@@ -807,15 +761,15 @@
         <div class="hrs">Мы ответим в рабочее время: Пн–Пт, 9:00–18:00</div>
       </div>
       <div class="ct" data-rv style="--i:1">
-        <h4>Формат работы</h4>
-        <p style="margin-top:12px;font-size:14px;color:var(--ink2)">Работаем без офиса: созваниваемся онлайн, принимаем заявки по почте и телефону.</p>
-        <div class="hrs">Бузулук · Бугуруслан · Сорочинск и районы</div>
-      </div>
-      <div class="ct" data-rv style="--i:2">
         <h4>Реквизиты для документов</h4>
         <p style="margin-top:12px;font-size:14px;color:var(--ink)"><b>ООО «Радио 56»</b></p>
         <p style="margin-top:6px;font-size:13px;color:var(--ink2)">ИНН 7726581710 · ОГРН 1077762658577<br>Лицензия Роскомнадзора № Л033-00114-77/00062730</p>
         <div class="hrs">Юридический адрес — в договорах и закрывающих документах.</div>
+      </div>
+      <div class="ct" data-rv style="--i:2">
+        <h4>Формат работы</h4>
+        <p style="margin-top:12px;font-size:14px;color:var(--ink2)">Работаем без офиса: созваниваемся онлайн, принимаем заявки по почте и телефону.</p>
+        <div class="hrs">Бузулук · Бугуруслан · Сорочинск и районы</div>
       </div>
     </div>
     <div class="ctaband" data-rv>
