@@ -39,8 +39,9 @@
       "url":"https://alexbtestdev-cmyk.github.io/radio56-website/",
       "image":"https://alexbtestdev-cmyk.github.io/radio56-website/img/og-cover.jpg",
       "description":"Медиахолдинг западного Оренбуржья: четыре FM-станции в Бузулуке, Бугуруслане и Сорочинске, более 200 000 человек в зоне вещания. Флагман — «Максима ФМ» с собственным эфиром 24/7.",
-      "telephone":"+7-922-825-05-50",
+      "telephone":"+7-922-875-11-10",
       "email":"radio56@bk.ru",
+      "sameAs":["https://t.me/Alex_Bird_PH"],
       "foundingDate":"2007",
       "taxID":"7726581710",
       "priceRange":"от 6 000 ₽",
@@ -48,6 +49,7 @@
       "address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Оренбургская область","addressLocality":"Бузулук"},
       "areaServed":[{"@type":"City","name":"Бузулук"},{"@type":"City","name":"Бугуруслан"},{"@type":"City","name":"Сорочинск"}],
       "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"}],
+      "contactPoint":[{"@type":"ContactPoint","telephone":"+7-922-875-11-10","email":"radio56@bk.ru","contactType":"sales","areaServed":"RU","availableLanguage":["Russian"]}],
       "identifier":[
         {"@type":"PropertyValue","propertyID":"ОГРН","value":"1077762658577"},
         {"@type":"PropertyValue","propertyID":"Лицензия Роскомнадзора","value":"Л033-00114-77/00062730"}
@@ -97,8 +99,8 @@
     <a href="#contacts">Контакты</a>
   </nav>
   <div class="nright">
-    <a class="btn bp sm ncta" href="#contacts">Связаться с нами</a>
-    <a class="pbtn" href="tel:+79228250550" aria-label="Позвонить: 8 922 825-05-50">
+    <a class="btn bp sm ncta" href="#contacts" data-contact>Связаться с нами</a>
+    <a class="pbtn" href="tel:+79228751110" aria-label="Позвонить: +7 (922) 875-11-10">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a12.5 12.5 0 0 0 6 6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>
     </a>
     <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
@@ -112,7 +114,11 @@
   <a class="dl" href="#advertisers">Рекламодателям <span>04</span></a>
   <a class="dl" href="#contacts">Контакты <span>05</span></a>
   <a class="dl" href="price.html">Прайс-лист <span>→</span></a>
-  <a class="btn ba" href="tel:+79228250550">📞 8&nbsp;922&nbsp;825-05-50</a>
+  <a class="btn ba" href="tel:+79228751110">📞 +7&nbsp;(922)&nbsp;875-11-10</a>
+  <a class="btn btg" href="https://t.me/Alex_Bird_PH" target="_blank" rel="noopener">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
+    Написать в Telegram
+  </a>
 </div>
 
 <main id="main">
@@ -136,7 +142,7 @@
         </div>
         <div class="hcta ent" style="--d:600ms">
           <a class="btn bp cta-pick" href="#stations">Выбрать станцию</a>
-          <a class="btn bg cta-calc" href="#contacts">Связаться с нами</a>
+          <a class="btn bg cta-calc" href="#contacts" data-contact>Связаться с нами</a>
         </div>
       </div>
 
@@ -166,7 +172,7 @@
               <div class="dchips"><span class="fq"><i></i>Бузулук · 100.2</span><span class="fq"><i></i>Сорочинск · 106.6</span></div>
               <div class="dmeta">
                 <a class="btn bg sm" href="#stations">Полное досье →</a>
-                <a class="btn ba sm" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%E2%80%94%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D0%B0%20%D0%A4%D0%9C">Заказать расчёт</a>
+                <a class="btn ba sm" href="#contacts" data-contact data-ctx="Максима ФМ">Связаться с нами</a>
               </div>
             </div>
 
@@ -181,7 +187,7 @@
               <div class="dchips"><span class="fq"><i></i>Бузулук · 103.8</span><span class="fq"><i></i>Бугуруслан · 105.4</span><span class="fq"><i></i>Сорочинск · 102.9</span></div>
               <div class="dmeta">
                 <a class="btn bg sm" href="#stations">Полное досье →</a>
-                <a class="btn ba sm" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%E2%80%94%20%D0%AE%D0%BC%D0%BE%D1%80%20%D0%A4%D0%9C">Заказать расчёт</a>
+                <a class="btn ba sm" href="#contacts" data-contact data-ctx="Юмор ФМ">Связаться с нами</a>
               </div>
             </div>
 
@@ -196,7 +202,7 @@
               <div class="dchips"><span class="fq"><i></i>Бузулук · 103.3</span><span class="fq"><i></i>Бугуруслан · 104.6</span><span class="fq"><i></i>Сорочинск · 106.1</span></div>
               <div class="dmeta">
                 <a class="btn bg sm" href="#stations">Полное досье →</a>
-                <a class="btn ba sm" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%E2%80%94%20Energy%20%D0%A4%D0%9C">Заказать расчёт</a>
+                <a class="btn ba sm" href="#contacts" data-contact data-ctx="Energy ФМ">Связаться с нами</a>
               </div>
             </div>
 
@@ -211,7 +217,7 @@
               <div class="dchips"><span class="fq"><i></i>Бузулук · 106.8</span></div>
               <div class="dmeta">
                 <a class="btn bg sm" href="#stations">Полное досье →</a>
-                <a class="btn ba sm" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%E2%80%94%20%D0%98%D1%81%D0%BA%D0%B0%D1%82%D0%B5%D0%BB%D1%8C">Заказать расчёт</a>
+                <a class="btn ba sm" href="#contacts" data-contact data-ctx="Искатель">Связаться с нами</a>
               </div>
             </div>
 
@@ -362,7 +368,7 @@
               </div>
             </div>
           </details>
-          <div class="sact"><a class="btn ba" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%E2%80%94%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D0%B0%20%D0%A4%D0%9C">Заказать расчёт с этой станцией</a></div>
+          <div class="sact"><a class="btn ba" href="#contacts" data-contact data-ctx="Максима ФМ">Связаться с нами</a></div>
         </div>
 
         <div class="cslide panel" data-p="humor" id="panel-humor" role="tabpanel" aria-labelledby="tab-humor" style="--c:var(--st-hum)">
@@ -423,7 +429,7 @@
               </div>
             </div>
           </details>
-          <div class="sact"><a class="btn ba" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%E2%80%94%20%D0%AE%D0%BC%D0%BE%D1%80%20%D0%A4%D0%9C">Заказать расчёт с этой станцией</a></div>
+          <div class="sact"><a class="btn ba" href="#contacts" data-contact data-ctx="Юмор ФМ">Связаться с нами</a></div>
         </div>
 
         <div class="cslide panel" data-p="energy" id="panel-energy" role="tabpanel" aria-labelledby="tab-energy" style="--c:var(--st-enr)">
@@ -484,7 +490,7 @@
               </div>
             </div>
           </details>
-          <div class="sact"><a class="btn ba" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%E2%80%94%20Energy%20%D0%A4%D0%9C">Заказать расчёт с этой станцией</a></div>
+          <div class="sact"><a class="btn ba" href="#contacts" data-contact data-ctx="Energy ФМ">Связаться с нами</a></div>
         </div>
 
         <div class="cslide panel" data-p="iskatel" id="panel-iskatel" role="tabpanel" aria-labelledby="tab-iskatel" style="--c:var(--st-isk)">
@@ -545,7 +551,7 @@
               </div>
             </div>
           </details>
-          <div class="sact"><a class="btn ba" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%E2%80%94%20%D0%98%D1%81%D0%BA%D0%B0%D1%82%D0%B5%D0%BB%D1%8C">Заказать расчёт с этой станцией</a></div>
+          <div class="sact"><a class="btn ba" href="#contacts" data-contact data-ctx="Искатель">Связаться с нами</a></div>
         </div>
 
       </div>
@@ -576,6 +582,18 @@
             <circle class="zone" cx="303" cy="127" r="80"/>
             <circle class="zone" cx="280" cy="320" r="80"/>
             <circle class="zone" cx="400" cy="398" r="80"/>
+
+            <g class="waves" aria-hidden="true">
+              <circle class="wave" cx="303" cy="127" r="8" style="--k:0;--cd:0s"/>
+              <circle class="wave" cx="303" cy="127" r="8" style="--k:1;--cd:0s"/>
+              <circle class="wave" cx="280" cy="320" r="8" style="--k:0;--cd:.9s"/>
+              <circle class="wave" cx="280" cy="320" r="8" style="--k:1;--cd:.9s"/>
+              <circle class="wave" cx="280" cy="320" r="8" style="--k:2;--cd:.9s"/>
+              <circle class="wave" cx="280" cy="320" r="8" style="--k:3;--cd:.9s"/>
+              <circle class="wave" cx="400" cy="398" r="8" style="--k:0;--cd:1.8s"/>
+              <circle class="wave" cx="400" cy="398" r="8" style="--k:1;--cd:1.8s"/>
+              <circle class="wave" cx="400" cy="398" r="8" style="--k:2;--cd:1.8s"/>
+            </g>
 
             <path class="bnd" d="M288,0 C275,40 262,60 263,88 C264,120 250,130 247,155 C230,200 195,215 188,247 C182,280 178,300 180,322 C182,350 188,362 192,380 C205,420 222,440 230,472 C240,510 244,520 247,547 L252,620"/>
             <text class="tiny" x="16" y="210">граница с Самарской обл.</text>
@@ -700,8 +718,8 @@
     </div>
 
     <div class="ctaline" data-rv>
-      <span>Не знаете, что выбрать? Позвоните — подберём пакет под задачу и бюджет.</span>
-      <a href="tel:+79228250550"><b>8&nbsp;922&nbsp;825-05-50</b></a>
+      <span>Не знаете, что выбрать? Свяжитесь — подберём пакет под задачу и бюджет.</span>
+      <a class="btn bg sm" href="#contacts" data-contact data-ctx="Подбор пакета">Связаться с нами</a>
     </div>
 
     <a class="pricelink" href="price.html" data-rv>
@@ -730,7 +748,7 @@
       <div class="lgc" style="--lc2:var(--amber2)" data-rv><div class="wk">Недели 1–4</div><b>Первые касания и узнаваемость</b><p>Слушатель встречает название 2–4 раза: лёгкое любопытство, «что-то знакомое». К концу первого месяца мелодия и фраза запомнились — появляются первые «слышал вас по радио» от клиентов.</p></div>
       <div class="lgc" style="--lc2:var(--ok);--i:1" data-rv><div class="wk">Месяц 2 и далее</div><b>Стабильный поток</b><p>Бренд стал частью городской звуковой среды. Новые кампании усиливают прежние, а не начинают с нуля.</p></div>
     </div>
-    <div class="honest" data-rv>Радио продаёт частотой контакта: чем чаще человек слышит название, тем спокойнее к нему относится. Хотите пример под вашу нишу — позвоните, расскажем по похожим кампаниям.</div>
+    <div class="honest" data-rv>Радио продаёт частотой контакта: чем чаще человек слышит название, тем спокойнее к нему относится. Хотите пример под вашу нишу — свяжитесь с нами, расскажем по похожим кампаниям.</div>
   </div>
 </section>
 
@@ -744,8 +762,9 @@
     <div class="ctg">
       <div class="ct" data-rv>
         <h4>Отдел рекламы</h4>
-        <div class="ln">📞 <a href="tel:+79228250550">8&nbsp;922&nbsp;825-05-50</a></div>
-        <div class="ln">✉️ <a href="mailto:radio56@bk.ru">radio56@bk.ru</a></div>
+        <div class="ln"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a12.5 12.5 0 0 0 6 6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><a href="tel:+79228751110">+7&nbsp;(922)&nbsp;875-11-10</a></div>
+        <div class="ln"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg><a href="https://t.me/Alex_Bird_PH" target="_blank" rel="noopener">@Alex_Bird_PH</a></div>
+        <div class="ln"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:radio56@bk.ru">radio56@bk.ru</a></div>
         <div class="hrs">Мы ответим в рабочее время: Пн–Пт, 9:00–18:00</div>
       </div>
       <div class="ct" data-rv style="--i:1">
@@ -756,18 +775,19 @@
       </div>
       <div class="ct" data-rv style="--i:2">
         <h4>Формат работы</h4>
-        <p style="margin-top:12px;font-size:14px;color:var(--ink2)">Работаем без офиса: созваниваемся онлайн, принимаем заявки по почте и телефону.</p>
+        <p style="margin-top:12px;font-size:14px;color:var(--ink2)">Работаем без офиса: созваниваемся онлайн, принимаем заявки по почте, в Telegram и по телефону.</p>
         <div class="hrs">Бузулук · Бугуруслан · Сорочинск и районы</div>
       </div>
     </div>
     <div class="ctaband" data-rv>
       <div>
         <h3>Готовы обсудить кампанию?</h3>
-        <p>Позвоните или напишите — пришлём расчёт под вашу задачу, город и бюджет в рабочее время.</p>
+        <p>Выберите удобный канал — пришлём расчёт под вашу задачу, город и бюджет в рабочее время.</p>
       </div>
       <div class="acts">
-        <a class="btn w" href="tel:+79228250550">📞 8&nbsp;922&nbsp;825-05-50</a>
-        <a class="btn o" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8">✉️ Написать письмо</a>
+        <a class="btn w" href="tel:+79228751110">📞 Позвонить</a>
+        <a class="btn w" href="https://t.me/Alex_Bird_PH" target="_blank" rel="noopener">✈️ Telegram</a>
+        <a class="btn o" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0">✉️ Письмо</a>
       </div>
     </div>
   </div>
@@ -788,10 +808,10 @@
       <div>
         <div class="fh">Контакты</div>
         <div class="fl">
+          <a href="tel:+79228751110">+7&nbsp;(922)&nbsp;875-11-10</a>
+          <a href="https://t.me/Alex_Bird_PH" target="_blank" rel="noopener">Telegram · @Alex_Bird_PH</a>
           <a href="mailto:radio56@bk.ru">radio56@bk.ru</a>
-          <a href="tel:+79228250550">8&nbsp;922&nbsp;825-05-50</a>
           <span>Пн–Пт, 9:00–18:00</span>
-          <span>Полные реквизиты — в разделе «Контакты»</span>
         </div>
       </div>
       <div>
@@ -815,6 +835,28 @@
     </div>
   </div>
 </footer>
+
+<div class="cpop" id="cpop" role="dialog" aria-label="Способы связи" hidden>
+  <div class="cpop-h">
+    <span class="cpop-t">Связаться с нами</span>
+    <button class="cpop-x" id="cpopX" type="button" aria-label="Закрыть">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <span class="cpop-ctx" id="cpopCtx"></span>
+  <a class="cpop-i" id="cpopTel" href="tel:+79228751110">
+    <i aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h3l1.5 4-2 1.4a12.5 12.5 0 0 0 6 6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg></i>
+    <span><b>Позвонить</b><em>+7 (922) 875-11-10</em></span>
+  </a>
+  <a class="cpop-i" id="cpopTg" href="https://t.me/Alex_Bird_PH" target="_blank" rel="noopener">
+    <i aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg></i>
+    <span><b>Написать в Telegram</b><em>@Alex_Bird_PH</em></span>
+  </a>
+  <a class="cpop-i" id="cpopMail" href="mailto:radio56@bk.ru">
+    <i aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg></i>
+    <span><b>Отправить письмо</b><em>radio56@bk.ru</em></span>
+  </a>
+</div>
 
 <script src="js/main.js" defer></script>
 </body>

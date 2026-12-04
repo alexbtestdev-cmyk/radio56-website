@@ -9,6 +9,7 @@ function clamp(v,a,b){return v<a?a:(v>b?b:v);}
 var RM=false; try{RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
 function animOK(){return !RM;}
 
+var MAIL='radio56@bk.ru';
 var NAME={maxima:'Максима ФМ',humor:'Юмор ФМ',energy:'Energy ФМ',iskatel:'Искатель'};
 var CVAR={maxima:'--st-max',humor:'--st-hum',energy:'--st-enr',iskatel:'--st-isk'};
 var ORDER=['maxima','humor','energy','iskatel'];
@@ -25,6 +26,70 @@ function paintAccent(){
   root.style.setProperty('--prog-c',c);
 }
 guard(readColors);
+
+/* ---------- выбор канала связи ---------- */
+guard(function(){
+  var pop=$('#cpop'); if(!pop){return;}
+  var ctxEl=$('#cpopCtx'), mail=$('#cpopMail'), closeBtn=$('#cpopX');
+  var trigger=null, opened=false;
+
+  function place(btn){
+    var r=btn.getBoundingClientRect();
+    var w=pop.offsetWidth, h=pop.offsetHeight;
+    var left=clamp(r.left, 12, Math.max(12, window.innerWidth-w-12));
+    var top=r.bottom+8;
+    if(top+h>window.innerHeight-12){
+      var above=r.top-h-8;
+      top=(above>=12)?above:clamp(window.innerHeight-h-12,12,Math.max(12,r.top-12));
+    }
+    pop.style.left=Math.round(left)+'px';
+    pop.style.top=Math.round(top)+'px';
+  }
+  function open(btn){
+    var ctx=btn.getAttribute('data-ctx')||'';
+    if(ctx){ctxEl.textContent='Вы смотрите: '+ctx;ctxEl.hidden=false;}
+    else{ctxEl.textContent='Пн–Пт, 9:00–18:00';ctxEl.hidden=false;}
+    mail.href='mailto:'+MAIL+'?subject='+encodeURIComponent(ctx?('Запрос расчёта — '+ctx):'Запрос расчёта');
+    pop.hidden=false;
+    place(btn);
+    requestAnimationFrame(function(){pop.classList.add('open');});
+    trigger=btn; opened=true;
+    var first=pop.querySelector('.cpop-i');
+    if(first){first.focus();}
+  }
+  function close(back){
+    if(!opened){return;}
+    opened=false;
+    pop.classList.remove('open');
+    var t=trigger; trigger=null;
+    setTimeout(function(){pop.hidden=true;},animOK()?190:0);
+    if(back&&t){try{t.focus();}catch(e){}}
+  }
+  doc.addEventListener('click',function(e){
+    var b=e.target.closest('[data-contact]');
+    if(b){
+      e.preventDefault();
+      if(opened&&trigger===b){close(true);}else{open(b);}
+      return;
+    }
+    if(opened&&!e.target.closest('#cpop')){close(false);}
+  });
+  if(closeBtn){closeBtn.addEventListener('click',function(){close(true);});}
+  $$('.cpop-i',pop).forEach(function(a){a.addEventListener('click',function(){close(false);});});
+  doc.addEventListener('keydown',function(e){
+    if(!opened){return;}
+    if(e.key==='Escape'){e.preventDefault();close(true);return;}
+    if(e.key==='Tab'){
+      var f=$$('a[href],button',pop).filter(function(x){return x.offsetParent!==null;});
+      if(!f.length){return;}
+      var first=f[0],last=f[f.length-1];
+      if(e.shiftKey&&doc.activeElement===first){e.preventDefault();last.focus();}
+      else if(!e.shiftKey&&doc.activeElement===last){e.preventDefault();first.focus();}
+    }
+  });
+  window.addEventListener('scroll',function(){if(opened){close(false);}},{passive:true});
+  window.addEventListener('resize',function(){if(opened){close(false);}});
+});
 
 /* ---------- проявление при скролле ---------- */
 guard(function(){
@@ -63,7 +128,7 @@ guard(function(){
   nodes.forEach(function(el){io.observe(el);});
 });
 
-/* ---------- единый покадровый цикл: эквалайзер + бегущая строка ---------- */
+/* ---------- единый покадровый цикл ---------- */
 var eqList=[],raf=0,running=false,lastT=0;
 var eqVisible=true,tickVisible=true,trow=null,ticker=null;
 var tickHalf=0,tickOff=0,tickVel=0,tickDir=1,tickHover=false;
@@ -328,7 +393,7 @@ guard(function(){
   placeNeedle(false);
 });
 
-/* ---------- точки выходов в пакетах ---------- */
+/* ---------- точки выходов ---------- */
 guard(function(){
   $$('.dots').forEach(function(box){
     if(box.children.length){return;}
@@ -360,29 +425,28 @@ guard(function(){
   setInterval(tick,30000);
 });
 
-/* ---------- карта: прорисовка по факту появления ---------- */
+/* ---------- карта: прорисовка и волны ---------- */
 guard(function(){
   var svg=$('#mapsvg');if(!svg){return;}
   var paths=$$('.draw',svg);
-  function prep(){
-    svg.classList.add('predraw');
-    paths.forEach(function(p){
-      var len=0;try{len=p.getTotalLength();}catch(e){}
-      if(len>0){p.style.strokeDasharray=len;p.style.strokeDashoffset=len;}
-    });
-  }
   function draw(){
     svg.classList.add('drawn');
     paths.forEach(function(p){p.style.strokeDashoffset='0';});
   }
-  if(!animOK()||!('IntersectionObserver' in window)){return;}
-  prep();
+  if(!animOK()||!('IntersectionObserver' in window)){
+    svg.classList.add('drawn');
+    return;
+  }
+  svg.classList.add('predraw');
+  paths.forEach(function(p){
+    var len=0;try{len=p.getTotalLength();}catch(e){}
+    if(len>0){p.style.strokeDasharray=len;p.style.strokeDashoffset=len;}
+  });
   var done=false;
   var io=new IntersectionObserver(function(en){
-    if(en[0].isIntersecting&&!done){
-      done=true;io.disconnect();
-      setTimeout(draw,380);
-    }
+    var vis=en[0].isIntersecting;
+    svg.classList.toggle('waves-on',vis);
+    if(vis&&!done){done=true;setTimeout(draw,380);}
   },{threshold:.2});
   io.observe(svg);
 });

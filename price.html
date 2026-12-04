@@ -32,7 +32,7 @@
   "@type":"OfferCatalog",
   "name":"Прайс-лист Радио 56",
   "url":"https://alexbtestdev-cmyk.github.io/radio56-website/price.html",
-  "provider":{"@type":"Organization","name":"ООО «Радио 56»","telephone":"+7-922-825-05-50","email":"radio56@bk.ru"},
+  "provider":{"@type":"Organization","name":"ООО «Радио 56»","telephone":"+7-922-875-11-10","email":"radio56@bk.ru","sameAs":["https://t.me/Alex_Bird_PH"]},
   "itemListElement":[
     {"@type":"Offer","name":"Старт","description":"4 дня × 4 выхода · ролик 20 сек · 1 частота · 16 выходов","price":"7200","priceCurrency":"RUB"},
     {"@type":"Offer","name":"Неделя","description":"7 дней × 4 выхода · ролик 20 сек · 1 частота · 28 выходов","price":"10920","priceCurrency":"RUB"},
@@ -62,7 +62,7 @@
   </nav>
   <div class="nright">
     <a class="btn bg sm ncta" href="index.html">← На главную</a>
-    <a class="pbtn" href="tel:+79228250550" aria-label="Позвонить: 8 922 825-05-50">
+    <a class="pbtn" href="tel:+79228751110" aria-label="Позвонить: +7 (922) 875-11-10">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a12.5 12.5 0 0 0 6 6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>
     </a>
     <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
@@ -76,7 +76,11 @@
   <a class="dl" href="#network">Сетевые тарифы <span>04</span></a>
   <a class="dl" href="#terms">Условия <span>05</span></a>
   <a class="dl" href="index.html">На главную <span>←</span></a>
-  <a class="btn ba" href="tel:+79228250550">📞 8&nbsp;922&nbsp;825-05-50</a>
+  <a class="btn ba" href="tel:+79228751110">📞 +7&nbsp;(922)&nbsp;875-11-10</a>
+  <a class="btn btg" href="https://t.me/Alex_Bird_PH" target="_blank" rel="noopener">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
+    Написать в Telegram
+  </a>
 </div>
 
 <main id="main">
@@ -88,7 +92,7 @@
     <h1 class="h2" style="margin-top:14px">Тарифы и условия <span class="acc">размещения</span></h1>
     <p class="lead" style="margin-top:14px">Полный прайс-лист холдинга: ставки за секунду, пакеты, спецпредложения для местных клиентов, сетевые тарифы и коэффициенты. <span class="pill">Без НДС · не оферта</span></p>
     <div class="hcta" style="margin-top:20px">
-      <a class="btn bp" href="index.html#contacts">Связаться с нами</a>
+      <a class="btn bp" href="index.html#contacts" data-contact>Связаться с нами</a>
       <a class="btn bg" href="index.html">← Вернуться на сайт</a>
     </div>
   </div>
@@ -128,26 +132,26 @@
         <div class="pico">🚀</div><h4>СТАРТ</h4><div class="pd">4 дня × 4 выхода</div>
         <div class="pack-price">7&nbsp;200&nbsp;₽<small>22,50&nbsp;₽/сек · 450&nbsp;₽ за выход</small></div>
         <div class="dots" data-dots="16" data-bonus="0"></div><div class="dcap">16 выходов · 320 сек эфира</div>
-        <div class="pprice"><a class="req" href="mailto:radio56@bk.ru?subject=%D0%9F%D0%B0%D0%BA%D0%B5%D1%82%20%D0%A1%D0%A2%D0%90%D0%A0%D0%A2">Заказать пакет</a></div>
+        <div class="pprice"><a class="req" href="index.html#contacts" data-contact data-ctx="Пакет «Старт»">Связаться с нами</a></div>
       </div>
       <div class="pack" style="--pc:var(--prim);--i:1" data-rv>
         <div class="pico">📅</div><h4>НЕДЕЛЯ</h4><div class="pd">7 дней × 4 выхода</div>
         <div class="pack-price">10&nbsp;920&nbsp;₽<small>19,50&nbsp;₽/сек · 390&nbsp;₽ за выход</small></div>
         <div class="dots" data-dots="28" data-bonus="0"></div><div class="dcap">28 выходов · 560 сек эфира</div>
-        <div class="pprice"><a class="req" href="mailto:radio56@bk.ru?subject=%D0%9F%D0%B0%D0%BA%D0%B5%D1%82%20%D0%9D%D0%95%D0%94%D0%95%D0%9B%D0%AF">Заказать пакет</a></div>
+        <div class="pprice"><a class="req" href="index.html#contacts" data-contact data-ctx="Пакет «Неделя»">Связаться с нами</a></div>
       </div>
       <div class="pack" style="--pc:var(--st-isk);--i:2" data-rv>
         <div class="pico">🗓️</div><h4>ПОЛУМЕСЯЦ</h4><div class="pd">14 дней × 4 выхода</div>
         <div class="pack-price">20&nbsp;160&nbsp;₽<small>18,00&nbsp;₽/сек · 360&nbsp;₽ за выход</small></div>
         <div class="dots" data-dots="56" data-bonus="0"></div><div class="dcap">56 выходов · 1 120 сек эфира</div>
-        <div class="pprice"><a class="req" href="mailto:radio56@bk.ru?subject=%D0%9F%D0%B0%D0%BA%D0%B5%D1%82%20%D0%9F%D0%9E%D0%9B%D0%A3%D0%9C%D0%95%D0%A1%D0%AF%D0%A6">Заказать пакет</a></div>
+        <div class="pprice"><a class="req" href="index.html#contacts" data-contact data-ctx="Пакет «Полумесяц»">Связаться с нами</a></div>
       </div>
       <div class="pack" style="--pc:var(--amber2);--i:3" data-rv>
         <span class="pflag">Выгодно</span>
         <div class="pico">👑</div><h4>МЕСЯЦ</h4><div class="pd">30 дней × 4 выхода + 2 бонусных</div>
         <div class="pack-price">36&nbsp;000&nbsp;₽<small>15,00&nbsp;₽/сек · 300&nbsp;₽ за выход</small></div>
         <div class="dots" data-dots="120" data-bonus="2"></div><div class="dcap">122 выхода · 2 440 сек эфира</div>
-        <div class="pprice"><a class="req" href="mailto:radio56@bk.ru?subject=%D0%9F%D0%B0%D0%BA%D0%B5%D1%82%20%D0%9C%D0%95%D0%A1%D0%AF%D0%A6">Заказать пакет</a></div>
+        <div class="pprice"><a class="req" href="index.html#contacts" data-contact data-ctx="Пакет «Месяц»">Связаться с нами</a></div>
       </div>
     </div>
     <div class="note" data-rv><span>💡</span><span>Чем длиннее кампания, тем дешевле каждый выход: от 450&nbsp;₽ на «Старте» до 300&nbsp;₽ на «Месяце». Узнаваемость строится повтором, поэтому длинные пакеты работают заметнее коротких.</span></div>
@@ -167,21 +171,21 @@
         <div class="pack-price">25&nbsp;200&nbsp;₽/мес<small>10,50&nbsp;₽/сек · 210&nbsp;₽ за выход</small></div>
         <div class="dots" data-dots="120" data-bonus="2"></div>
         <div class="dcap">122 выхода · +2 доп. выхода (день + вечер)</div>
-        <div class="pprice"><a class="req" href="mailto:radio56@bk.ru?subject=%D0%A1%D0%BF%D0%B5%D1%86%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D0%B0">Заказать</a></div>
+        <div class="pprice"><a class="req" href="index.html#contacts" data-contact data-ctx="Спецпредложение — Максима ФМ">Связаться с нами</a></div>
       </div>
       <div class="pack" style="--pc:var(--ok);--i:1" data-rv>
         <div class="pico">🎁</div><h4>ИСКАТЕЛЬ</h4><div class="pd">Бузулук · 4 выхода/день × 30 дней · золотой сегмент</div>
         <div class="pack-price">25&nbsp;200&nbsp;₽/мес<small>10,50&nbsp;₽/сек · 210&nbsp;₽ за выход</small></div>
         <div class="dots" data-dots="120" data-bonus="2"></div>
         <div class="dcap">122 выхода · +2 доп. выхода (день + вечер)</div>
-        <div class="pprice"><a class="req" href="mailto:radio56@bk.ru?subject=%D0%A1%D0%BF%D0%B5%D1%86%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%98%D1%81%D0%BA%D0%B0%D1%82%D0%B5%D0%BB%D1%8C">Заказать</a></div>
+        <div class="pprice"><a class="req" href="index.html#contacts" data-contact data-ctx="Спецпредложение — Искатель">Связаться с нами</a></div>
       </div>
       <div class="pack" style="--pc:var(--ok);--i:2" data-rv>
         <div class="pico">🎁</div><h4>БУГУРУСЛАН</h4><div class="pd">Юмор ФМ или Energy ФМ · 4 выхода/день × 30 дней · 1 частота</div>
         <div class="pack-price">25&nbsp;200&nbsp;₽/мес<small>10,50&nbsp;₽/сек · 210&nbsp;₽ за выход</small></div>
         <div class="dots" data-dots="120" data-bonus="2"></div>
         <div class="dcap">122 выхода · +2 доп. выхода (день + вечер)</div>
-        <div class="pprice"><a class="req" href="mailto:radio56@bk.ru?subject=%D0%A1%D0%BF%D0%B5%D1%86%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%91%D1%83%D0%B3%D1%83%D1%80%D1%83%D1%81%D0%BB%D0%B0%D0%BD">Заказать</a></div>
+        <div class="pprice"><a class="req" href="index.html#contacts" data-contact data-ctx="Спецпредложение — Бугуруслан">Связаться с нами</a></div>
       </div>
     </div>
     <div class="firewall" data-rv><span>🔒</span><span>Цены раздела действуют для заказчиков из зоны вещания при прямом размещении на одной частоте сроком до 30 дней. Для рекламных агентств, сетевых кампаний и объёмов свыше указанных — индивидуальные условия. Пакетные и спецпредложения не суммируются с другими акциями.</span></div>
@@ -238,8 +242,7 @@
         <b style="color:var(--ink)">Для рекламных агентств</b>
         <p style="margin-top:6px">Работаем по базовым ставкам за секунду с коэффициентами из этого прайс-листа. Условия для агентств, объёмные скидки и документы — по запросу.</p>
         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
-          <a class="req" href="mailto:radio56@bk.ru?subject=%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%B4%D0%BB%D1%8F%20%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2">✉️ Запросить условия</a>
-          <a class="req" href="tel:+79228250550">📞 Позвонить менеджеру</a>
+          <a class="req" href="index.html#contacts" data-contact data-ctx="Условия для агентств">Связаться с нами</a>
         </div>
       </div>
     </div>
@@ -250,8 +253,9 @@
         <p>Назовите город, станцию и бюджет — пришлём медиаплан с количеством выходов и итоговой ценой.</p>
       </div>
       <div class="acts">
-        <a class="btn w" href="tel:+79228250550">📞 8&nbsp;922&nbsp;825-05-50</a>
-        <a class="btn o" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81-%D0%BB%D0%B8%D1%81%D1%82%D1%83">✉️ Написать письмо</a>
+        <a class="btn w" href="tel:+79228751110">📞 Позвонить</a>
+        <a class="btn w" href="https://t.me/Alex_Bird_PH" target="_blank" rel="noopener">✈️ Telegram</a>
+        <a class="btn o" href="mailto:radio56@bk.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B0%D0%B9%D1%81-%D0%BB%D0%B8%D1%81%D1%82%D1%83">✉️ Письмо</a>
       </div>
     </div>
   </div>
@@ -272,10 +276,10 @@
       <div>
         <div class="fh">Контакты</div>
         <div class="fl">
+          <a href="tel:+79228751110">+7&nbsp;(922)&nbsp;875-11-10</a>
+          <a href="https://t.me/Alex_Bird_PH" target="_blank" rel="noopener">Telegram · @Alex_Bird_PH</a>
           <a href="mailto:radio56@bk.ru">radio56@bk.ru</a>
-          <a href="tel:+79228250550">8&nbsp;922&nbsp;825-05-50</a>
           <span>Пн–Пт, 9:00–18:00</span>
-          <span>Полные реквизиты — в разделе «Контакты» на сайте</span>
         </div>
       </div>
       <div>
@@ -298,6 +302,28 @@
     </div>
   </div>
 </footer>
+
+<div class="cpop" id="cpop" role="dialog" aria-label="Способы связи" hidden>
+  <div class="cpop-h">
+    <span class="cpop-t">Связаться с нами</span>
+    <button class="cpop-x" id="cpopX" type="button" aria-label="Закрыть">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <span class="cpop-ctx" id="cpopCtx"></span>
+  <a class="cpop-i" id="cpopTel" href="tel:+79228751110">
+    <i aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h3l1.5 4-2 1.4a12.5 12.5 0 0 0 6 6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg></i>
+    <span><b>Позвонить</b><em>+7 (922) 875-11-10</em></span>
+  </a>
+  <a class="cpop-i" id="cpopTg" href="https://t.me/Alex_Bird_PH" target="_blank" rel="noopener">
+    <i aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg></i>
+    <span><b>Написать в Telegram</b><em>@Alex_Bird_PH</em></span>
+  </a>
+  <a class="cpop-i" id="cpopMail" href="mailto:radio56@bk.ru">
+    <i aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg></i>
+    <span><b>Отправить письмо</b><em>radio56@bk.ru</em></span>
+  </a>
+</div>
 
 <script src="js/main.js" defer></script>
 </body>
