@@ -11,11 +11,11 @@ var RM=false; try{RM=window.matchMedia('(prefers-reduced-motion: reduce)').match
 function animOK(){return !RM;}
 
 var MAIL='radio56@bk.ru';
-var NAME={maxima:'Максима ФМ',humor:'Юмор ФМ',energy:'Energy ФМ',iskatel:'Искатель'};
-var FREQ={maxima:'100.2',humor:'103.8',energy:'103.3',iskatel:'106.8'};
-var CITIES={maxima:2,humor:3,energy:3,iskatel:1};
-var CVAR={maxima:'--st-max',humor:'--st-hum',energy:'--st-enr',iskatel:'--st-isk'};
-var ORDER=['maxima','humor','energy','iskatel'];
+var NAME={maxima:'Максима ФМ',energy:'Радио Энерджи',humor:'Юмор ФМ',iskatel:'Искатель'};
+var FREQ={maxima:'100.2',energy:'103.3',humor:'103.8',iskatel:'106.8'};
+var CITIES={maxima:2,energy:3,humor:3,iskatel:1};
+var CVAR={maxima:'--st-max',energy:'--st-enr',humor:'--st-hum',iskatel:'--st-isk'};
+var ORDER=['maxima','energy','humor','iskatel'];
 var CV={};
 function colorOf(v){try{return (getComputedStyle(root).getPropertyValue(v)||'').trim()||'#0F4C81';}catch(e){return '#0F4C81';}}
 function readColors(){for(var k in CVAR){CV[k]=colorOf(CVAR[k]);}}
@@ -30,10 +30,9 @@ function paintAccent(){
 }
 guard(readColors);
 
-/* общие переменные покадрового цикла */
 var eqList=[],raf=0,running=false,lastT=0;
 var eqVisible=true,tickVisible=true,trow=null,ticker=null;
-var tickHalf=0,tickOff=0,tickVel=0,tickDir=1,tickHover=false;
+var tickHalf=0,tickOff=0,tickVel=0,tickDir=-1,tickHover=false;
 var cars={};
 
 function sizeEq(){
@@ -93,7 +92,6 @@ function syncLoop(){
   else if(!want&&running){running=false;cancelAnimationFrame(raf);raf=0;}
 }
 
-/* настройка имени и одометр частоты */
 var SCR='АБВГДЕЖЗИКЛМНОПРСТУФХЦЧШЩЭЮЯ0123456789#/·';
 function scramble(el,text){
   if(!el){return;}
@@ -128,6 +126,12 @@ function sweepFreq(el,to){
   }
   el._raf=requestAnimationFrame(step);
 }
+function lockName(el){
+  if(!el||!animOK()){return;}
+  el.classList.remove('tune-in');
+  void el.offsetWidth;
+  el.classList.add('tune-in');
+}
 function tuneReadout(id,changed){
   var fr=$('#drFreq'),nm=$('#drName'),sg=$('#drSig'),st=$('#stereo');
   if(sg){sg.setAttribute('data-n',String(CITIES[id]));sg.setAttribute('aria-label','Городов вещания: '+CITIES[id]);}
@@ -141,7 +145,6 @@ function tuneReadout(id,changed){
   }
 }
 
-/* карусели с бесшовной петлёй */
 function buildCarousel(key,vpId,trId){
   var vp=$('#'+vpId),tr=$('#'+trId);
   if(!vp||!tr){return null;}
@@ -289,8 +292,8 @@ function selectSt(id,dir){
   moveRail(id);
   tuneReadout(id,changed);
   if(changed){
-    scramble($('.doss.on .dname'),NAME[id].toUpperCase());
-    scramble($('.panel.on h3'),NAME[id].toUpperCase());
+    lockName($('.doss.on:not([inert]) .dname'));
+    lockName($('.panel.on:not([inert]) h3'));
     eqList.forEach(function(o){if(o.id===id){o.vals=[];}});
   }
   guard(sizeEq);
@@ -301,7 +304,6 @@ function selectSt(id,dir){
   if(st&&changed){st.textContent='Станция: '+NAME[id];}
 }
 
-/* выбор канала связи */
 guard(function(){
   var pop=$('#cpop'); if(!pop){return;}
   var ctxEl=$('#cpopCtx'),mail=$('#cpopMail'),closeBtn=$('#cpopX');
@@ -363,7 +365,6 @@ guard(function(){
   window.addEventListener('resize',function(){if(opened){close(false);}});
 });
 
-/* проявление при скролле */
 guard(function(){
   var items=$$('[data-rv]');
   if(!items.length||!animOK()||!('IntersectionObserver' in window)){return;}
@@ -376,7 +377,6 @@ guard(function(){
   items.forEach(function(el){io.observe(el);});
 });
 
-/* счётчики */
 guard(function(){
   var nodes=$$('[data-count]');
   if(!nodes.length||!animOK()||!('IntersectionObserver' in window)){return;}
@@ -399,7 +399,6 @@ guard(function(){
   nodes.forEach(function(el){io.observe(el);});
 });
 
-/* станции: шкала, полоса, карусели */
 guard(function(){
   scale=$('#scale');needle=$('#needle');
   if(needle){needle.style.left='0px';}
@@ -454,7 +453,6 @@ guard(function(){
   placeNeedle(false);
 });
 
-/* эквалайзер и бегущая строка */
 guard(function(){
   $$('.eqc').forEach(function(c){
     var ctx=c.getContext('2d');
@@ -476,7 +474,6 @@ guard(function(){
   }
 });
 
-/* точки выходов */
 guard(function(){
   $$('.dots').forEach(function(box){
     if(box.children.length){return;}
@@ -487,7 +484,6 @@ guard(function(){
   });
 });
 
-/* часы блоков */
 guard(function(){
   if(!$$('.clockcard').length){return;}
   function tick(){
@@ -508,7 +504,6 @@ guard(function(){
   setInterval(tick,30000);
 });
 
-/* линейка суток */
 guard(function(){
   var now=$('#drNow'),cap=$('#drCap');
   if(!now||!cap){return;}
@@ -527,7 +522,6 @@ guard(function(){
   setInterval(tick,1000);
 });
 
-/* карта */
 guard(function(){
   var svg=$('#mapsvg');if(!svg){return;}
   var paths=$$('.draw',svg);
@@ -550,7 +544,6 @@ guard(function(){
   io.observe(svg);
 });
 
-/* сворачиваемые блоки */
 guard(function(){
   var ds=$$('details.fold');
   if(!ds.length){return;}
@@ -568,7 +561,6 @@ guard(function(){
   ds.forEach(function(d){d.addEventListener('toggle',function(){for(var k in cars){cars[k].measure();}});});
 });
 
-/* меню, скролл, активный раздел */
 function menu(v){
   doc.body.classList.toggle('menu',v);
   var b=$('#burger');if(b){b.setAttribute('aria-expanded',v?'true':'false');}
@@ -598,8 +590,8 @@ guard(function(){
       var h=doc.documentElement.scrollHeight-window.innerHeight;
       var p=$('#prog');if(p){p.style.width=(h>0?Math.min(y/h,1)*100:0)+'%';}
       var nav=$('#nav');if(nav){nav.classList.toggle('stuck',y>8);}
-      if(y>lastY+1){tickDir=1;}
-      else if(y<lastY-1){tickDir=-1;}
+      if(y>lastY+1){tickDir=-1;}
+      else if(y<lastY-1){tickDir=1;}
       lastY=y;
     });
   }
@@ -626,7 +618,6 @@ guard(function(){
   }
 });
 
-/* resize */
 guard(function(){
   var t=0;
   window.addEventListener('resize',function(){
@@ -646,7 +637,6 @@ guard(function(){
   });
 });
 
-/* наверх */
 guard(function(){
   doc.addEventListener('click',function(e){
     var t=e.target.closest('[data-act]');if(!t){return;}
