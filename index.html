@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
 <title>Радио 56 — реклама на радио в Бузулуке, Бугуруслане, Сорочинске</title>
-<meta name="description" content="Медиахолдинг «Радио 56»: 4 станции, 3 города, 9 FM-частот, более 200 000 человек в зоне вещания. Собственный эфир «Максима ФМ» 24/7. Тарифы от 6,00 ₽ за секунду.">
+<meta name="description" content="Медиахолдинг «Радио 56»: 4 станции, 3 города, 9 FM-частот, более 200 000 человек в зоне вещания. Собственный эфир «Максима ФМ» 24/7. Тарифы от 5,00 ₽ за секунду.">
 <meta name="theme-color" content="#0F4C81">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://alexbtestdev-cmyk.github.io/radio56-website/">
@@ -33,7 +34,7 @@
   "@graph":[
     {
       "@type":["LocalBusiness","Organization"],
-      "@id":"#radio56",
+      "@id":"https://alexbtestdev-cmyk.github.io/radio56-website/#radio56",
       "name":"Радио 56",
       "legalName":"ООО «Радио 56»",
       "url":"https://alexbtestdev-cmyk.github.io/radio56-website/",
@@ -44,35 +45,47 @@
       "sameAs":["https://t.me/Alex_Bird_PH"],
       "foundingDate":"2007",
       "taxID":"7726581710",
-      "priceRange":"от 6 000 ₽",
+      "priceRange":"от 5,00 ₽ за секунду",
       "currenciesAccepted":"RUB",
       "address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Оренбургская область","addressLocality":"Бузулук"},
       "areaServed":[{"@type":"City","name":"Бузулук"},{"@type":"City","name":"Бугуруслан"},{"@type":"City","name":"Сорочинск"}],
       "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"}],
-      "contactPoint":[{"@type":"ContactPoint","telephone":"+7-922-875-11-10","email":"radio56@bk.ru","contactType":"sales","areaServed":"RU","availableLanguage":["Russian"]}],
+      "contactPoint":[
+        {"@type":"ContactPoint","telephone":"+7-922-875-11-10","email":"radio56@bk.ru","contactType":"sales","description":"Главный редактор","areaServed":"RU","availableLanguage":["Russian"]},
+        {"@type":"ContactPoint","telephone":"+7-922-839-30-22","contactType":"sales","description":"Коммерческий директор, мессенджер MAX","areaServed":"RU","availableLanguage":["Russian"]}
+      ],
       "identifier":[
         {"@type":"PropertyValue","propertyID":"ОГРН","value":"1077762658577"},
-        {"@type":"PropertyValue","propertyID":"Лицензия Роскомнадзора","value":"Л033-00114-77/00062730"}
+        {"@type":"PropertyValue","propertyID":"Лицензия Роскомнадзора","value":"Л030-00114-77/00070260"}
       ],
-      "subOrganization":[{"@id":"#maxima"},{"@id":"#humor"},{"@id":"#energy"},{"@id":"#iskatel"}]
+      "subOrganization":[
+        {"@id":"https://alexbtestdev-cmyk.github.io/radio56-website/#maxima"},
+        {"@id":"https://alexbtestdev-cmyk.github.io/radio56-website/#humor"},
+        {"@id":"https://alexbtestdev-cmyk.github.io/radio56-website/#energy"},
+        {"@id":"https://alexbtestdev-cmyk.github.io/radio56-website/#iskatel"}
+      ]
     },
     {
-      "@type":"RadioStation","@id":"#maxima","name":"Максима ФМ","parentOrganization":{"@id":"#radio56"},
+      "@type":"RadioStation","@id":"https://alexbtestdev-cmyk.github.io/radio56-website/#maxima","name":"Максима ФМ",
+      "parentOrganization":{"@id":"https://alexbtestdev-cmyk.github.io/radio56-website/#radio56"},
       "description":"Флагман холдинга и единственная собственная станция: эфир 24/7, своя сетка вещания и свои рекламные блоки. Аудитория 30–60+, ядро 30–45.",
       "areaServed":[{"@type":"City","name":"Бузулук"},{"@type":"City","name":"Сорочинск"}]
     },
     {
-      "@type":"RadioStation","@id":"#humor","name":"Юмор ФМ","parentOrganization":{"@id":"#radio56"},
+      "@type":"RadioStation","@id":"https://alexbtestdev-cmyk.github.io/radio56-website/#humor","name":"Юмор ФМ",
+      "parentOrganization":{"@id":"https://alexbtestdev-cmyk.github.io/radio56-website/#radio56"},
       "description":"Сетевая станция. 60% отечественной музыки и 40% юмора. Аудитория 25–55, ядро 30–50.",
       "areaServed":[{"@type":"City","name":"Бузулук"},{"@type":"City","name":"Бугуруслан"},{"@type":"City","name":"Сорочинск"}]
     },
     {
-      "@type":"RadioStation","@id":"#energy","name":"Energy ФМ","parentOrganization":{"@id":"#radio56"},
+      "@type":"RadioStation","@id":"https://alexbtestdev-cmyk.github.io/radio56-website/#energy","name":"Energy ФМ",
+      "parentOrganization":{"@id":"https://alexbtestdev-cmyk.github.io/radio56-website/#radio56"},
       "description":"Сетевая станция. Hit Music Only: мировые и отечественные хиты, эфирные шоу и интерактивы. Аудитория 25–45, ядро 25.",
       "areaServed":[{"@type":"City","name":"Бузулук"},{"@type":"City","name":"Бугуруслан"},{"@type":"City","name":"Сорочинск"}]
     },
     {
-      "@type":"RadioStation","@id":"#iskatel","name":"Искатель","parentOrganization":{"@id":"#radio56"},
+      "@type":"RadioStation","@id":"https://alexbtestdev-cmyk.github.io/radio56-website/#iskatel","name":"Искатель",
+      "parentOrganization":{"@id":"https://alexbtestdev-cmyk.github.io/radio56-website/#radio56"},
       "description":"Сетевая станция. 65% музыки со смыслом и 35% познавательных программ. Аудитория — мужчины 25–45, руководители и специалисты.",
       "areaServed":[{"@type":"City","name":"Бузулук"}]
     }
@@ -100,7 +113,7 @@
   </nav>
   <div class="nright">
     <a class="btn bp sm ncta" href="#contacts" data-contact>Связаться с нами</a>
-    <a class="pbtn" href="tel:+79228751110" aria-label="Позвонить: +7 (922) 875-11-10">
+    <a class="pbtn" href="tel:+79228751110" aria-label="Позвонить главному редактору: +7 (922) 875-11-10">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a12.5 12.5 0 0 0 6 6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>
     </a>
     <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
@@ -113,8 +126,11 @@
   <a class="dl" href="#geography">География <span>03</span></a>
   <a class="dl" href="#advertisers">Рекламодателям <span>04</span></a>
   <a class="dl" href="#contacts">Контакты <span>05</span></a>
-  <a class="dl" href="price.html">Прайс-лист <span>→</span></a>
-  <a class="btn ba" href="tel:+79228751110">📞 +7&nbsp;(922)&nbsp;875-11-10</a>
+  <a class="btn ba" href="tel:+79228751110">📞 +7&nbsp;(922)&nbsp;875-11-10 · гл.&nbsp;редактор</a>
+  <a class="btn bmx" href="tel:+79228393022">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 16V8l4 5 4-5v8"/></svg>
+    MAX +7&nbsp;(922)&nbsp;839-30-22 · ком.&nbsp;директор
+  </a>
   <a class="btn btg" href="https://t.me/Alex_Bird_PH" target="_blank" rel="noopener">
     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
     Написать в Telegram
@@ -122,7 +138,6 @@
 </div>
 
 <main id="main">
-<!-- HERO -->
 <section class="hero" id="top">
   <div class="hgrad" aria-hidden="true"></div>
   <div class="wrap">
@@ -130,17 +145,19 @@
       <div class="hcopy">
         <span class="eyebrow ent" style="--d:60ms">Западное Оренбуржье · 9 FM-частот</span>
         <h1 class="hero-title">
-          <span class="ln"><span style="--d:140ms">Голос вашего бизнеса</span></span>
-          <span class="ln"><span style="--d:230ms"><em>на западе Оренбургской области</em></span></span>
+          <span class="ln"><span style="--d:140ms">Реклама на радио</span></span>
+          <span class="ln"><span style="--d:230ms"><em>в Бузулуке, Бугуруслане</em></span></span>
+          <span class="ln"><span style="--d:320ms"><em>и Сорочинске</em></span></span>
         </h1>
-        <p class="lead ent" style="--d:330ms;margin-top:16px">Четыре станции, девять FM-частот, три города. В зоне вещания — более 200&nbsp;000 человек. Флагман холдинга — «Максима ФМ» с собственным эфиром 24/7.</p>
+        <p class="hero-sub ent" style="--d:400ms">Голос вашего бизнеса на западе Оренбургской области</p>
+        <p class="lead ent" style="--d:460ms;margin-top:10px">Четыре станции, девять FM-частот, три города. В зоне вещания — более 200&nbsp;000 человек. Флагман холдинга — «Максима ФМ» с собственным эфиром 24/7.</p>
         <div class="hstats">
-          <div class="chip ent" style="--d:410ms"><b data-count="4">4</b><span>Станции</span></div>
-          <div class="chip ent" style="--d:450ms"><b data-count="3">3</b><span>Города</span></div>
-          <div class="chip ent" style="--d:490ms"><b data-count="9">9</b><span>FM-частот</span></div>
-          <div class="chip ent" style="--d:530ms"><b data-count="200000" data-suf="+">200&nbsp;000+</b><span>В зоне вещания</span></div>
+          <div class="chip ent" style="--d:520ms"><b data-count="4">4</b><span>Станции</span></div>
+          <div class="chip ent" style="--d:560ms"><b data-count="3">3</b><span>Города</span></div>
+          <div class="chip ent" style="--d:600ms"><b data-count="9">9</b><span>FM-частот</span></div>
+          <div class="chip ent" style="--d:640ms"><b data-count="200000" data-suf="+">200&nbsp;000+</b><span>В зоне вещания</span></div>
         </div>
-        <div class="hcta ent" style="--d:600ms">
+        <div class="hcta ent" style="--d:700ms">
           <a class="btn bp cta-pick" href="#stations">Выбрать станцию</a>
           <a class="btn bg cta-calc" href="#contacts" data-contact>Связаться с нами</a>
         </div>
@@ -148,14 +165,24 @@
 
       <div class="selbox ent" id="selector" style="--d:300ms">
         <div class="selhead"><span class="plate">Приёмник холдинга</span><span class="plate">1 своя · 3 сетевые</span></div>
+
+        <div class="dialtop">
+          <div class="dialread"><span class="dr-freq" id="drFreq">100.2</span><span class="dr-mhz">MHz</span><span class="dr-name" id="drName">МАКСИМА ФМ</span></div>
+          <div class="dialmeta">
+            <span class="dr-sig" id="drSig" data-n="2" role="img" aria-label="Городов вещания: 2"><i></i><i></i><i></i><i></i></span>
+            <span class="stereo" id="stereo">STEREO</span>
+          </div>
+        </div>
+
         <div class="scale" id="scale" tabindex="0" role="group" aria-label="Шкала настройки станции">
           <div class="tl"></div>
           <button class="stop on" type="button" data-st="maxima" style="left:12.5%;--c:var(--st-max)" aria-pressed="true"><i></i><span>Максима ФМ</span></button>
           <button class="stop" type="button" data-st="humor" style="left:37.5%;--c:var(--st-hum)" aria-pressed="false"><i></i><span>Юмор ФМ</span></button>
           <button class="stop" type="button" data-st="energy" style="left:62.5%;--c:var(--st-enr)" aria-pressed="false"><i></i><span>Energy ФМ</span></button>
           <button class="stop" type="button" data-st="iskatel" style="left:87.5%;--c:var(--st-isk)" aria-pressed="false"><i></i><span>Искатель</span></button>
-          <div class="needle" id="needle" aria-hidden="true"><i class="nbar"></i></div>
+          <div class="needle" id="needle" aria-hidden="true"><b class="nptr"></b><i class="nbar"></i></div>
         </div>
+        <div class="mhz" aria-hidden="true"><span>98</span><span>100</span><span>102</span><span>104</span><span>106</span><span>108</span></div>
         <p class="hint">Тяните шкалу или листайте карточку влево-вправо — приёмник перестроится.</p>
 
         <div class="carousel" id="heroCar" tabindex="0" role="group" aria-roledescription="карусель" aria-label="Краткое досье станции">
@@ -163,10 +190,10 @@
 
             <div class="cslide doss on" data-d="maxima" style="--c:var(--st-max)">
               <div class="dtop">
-                <span class="lslot lslot-doss"><img src="img/logos/logo-maxima.webp" alt="Максима ФМ" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">М</span></span>
+                <span class="lslot lslot-doss"><img src="img/logos/logo-maxima.webp" width="123" height="48" alt="Максима ФМ" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">М</span></span>
                 <span class="dname">МАКСИМА ФМ</span><span class="dtag">Собственный эфир 24/7</span>
               </div>
-              <p class="dsl">«Твоя музыка. Твой город. Твоя Максима.»</p>
+              <p class="dsl">Твоё радио «Максима ФМ»</p>
               <canvas class="eqc" data-eq="maxima" aria-hidden="true"></canvas>
               <p class="daud"><b>Аудитория:</b> 30–60+, ядро 30–45 — автомобилисты, офис, семьи.</p>
               <div class="dchips"><span class="fq"><i></i>Бузулук · 100.2</span><span class="fq"><i></i>Сорочинск · 106.6</span></div>
@@ -178,7 +205,7 @@
 
             <div class="cslide doss" data-d="humor" style="--c:var(--st-hum)">
               <div class="dtop">
-                <span class="lslot lslot-doss"><img src="img/logos/logo-humor.webp" alt="Юмор ФМ" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">Ю</span></span>
+                <span class="lslot lslot-doss"><img src="img/logos/logo-humor.webp" width="48" height="48" alt="Юмор ФМ" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">Ю</span></span>
                 <span class="dname">ЮМОР ФМ</span><span class="dtag">Сетевая · 3 города</span>
               </div>
               <p class="dsl">Первая юмористическая радиостанция России. Дарим позитив уже более 20 лет.</p>
@@ -193,7 +220,7 @@
 
             <div class="cslide doss" data-d="energy" style="--c:var(--st-enr)">
               <div class="dtop">
-                <span class="lslot lslot-doss"><img src="img/logos/logo-energy.webp" alt="Energy ФМ" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">E</span></span>
+                <span class="lslot lslot-doss"><img src="img/logos/logo-energy.webp" width="58" height="48" alt="Energy ФМ" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">E</span></span>
                 <span class="dname">ENERGY ФМ</span><span class="dtag">Сетевая · 3 города</span>
               </div>
               <p class="dsl">Только лучшая музыка! (Hit Music Only)</p>
@@ -208,7 +235,7 @@
 
             <div class="cslide doss" data-d="iskatel" style="--c:var(--st-isk)">
               <div class="dtop">
-                <span class="lslot lslot-doss"><img src="img/logos/logo-iskatel.webp" alt="Искатель" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">И</span></span>
+                <span class="lslot lslot-doss"><img src="img/logos/logo-iskatel.webp" width="125" height="48" alt="Искатель" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">И</span></span>
                 <span class="dname">ИСКАТЕЛЬ</span><span class="dtag">Сетевая · Бузулук</span>
               </div>
               <p class="dsl">«Бороться и искать, найти и не сдаваться.»</p>
@@ -222,8 +249,8 @@
             </div>
 
           </div>
-          <button class="cnav prev" type="button" data-car="hero" data-dir="-1" aria-label="Предыдущая станция"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-          <button class="cnav next" type="button" data-car="hero" data-dir="1" aria-label="Следующая станция"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          <button class="cnav prev" type="button" data-dir="-1" aria-label="Предыдущая станция"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button class="cnav next" type="button" data-dir="1" aria-label="Следующая станция"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
         </div>
       </div>
     </div>
@@ -253,7 +280,6 @@
   </div>
 </section>
 
-<!-- TRUST -->
 <div class="trust">
   <div class="wrap">
     <ul class="trustrow" data-rv>
@@ -265,7 +291,6 @@
   </div>
 </div>
 
-<!-- ABOUT -->
 <section class="sec" id="about" style="--sec:var(--prim)">
   <div class="wrap">
     <div class="agrid">
@@ -274,7 +299,7 @@
         <h2 class="h2" style="margin-top:14px">Надёжный медиапартнёр <span class="acc">в вашем регионе</span></h2>
         <div class="acopy" style="margin-top:16px">
           <p class="lead">ООО «Радио 56» — крупнейшая сеть FM-станций западного Оренбуржья: Бузулук, Бугуруслан, Сорочинск. В зоне вещания — более 200&nbsp;000 человек.</p>
-          <p class="lead">Флагман — <b style="color:var(--ink)">«Максима ФМ»</b>: собственная станция с собственным эфиром 24/7 и местными новостями Бузулука и Сорочинска. Юмор ФМ, Energy ФМ и Искатель — сетевые станции.</p>
+          <p class="lead">Флагман — <b style="color:var(--ink)">«Максима ФМ»</b>: собственная станция с собственным эфиром 24/7 и своей сеткой вещания. Юмор ФМ, Energy ФМ и Искатель — сетевые станции.</p>
         </div>
       </div>
       <div data-rv style="--i:1">
@@ -288,21 +313,20 @@
   </div>
 </section>
 
-<!-- STATIONS -->
 <section class="sec alt" id="stations" style="--sec:var(--st-max)">
   <div class="wrap">
     <div class="shead" data-rv>
       <span class="eyebrow">Портфель станций</span>
       <h2 class="h2">Своя станция и три сетевые — <span class="acc">один холдинг</span></h2>
-      <p class="lead">Листайте карточки влево-вправо или выбирайте станцию на полосе сверху.</p>
+      <p class="lead">Листайте карточки влево-вправо или выбирайте станцию на шкале приёмника.</p>
     </div>
 
     <div class="strail" id="strail" role="tablist" aria-label="Станции холдинга" data-rv>
       <span class="rail-ind" id="railInd" aria-hidden="true"></span>
-      <button class="stb on" type="button" role="tab" id="tab-maxima" aria-controls="panel-maxima" data-st="maxima" style="--c:var(--st-max)" aria-selected="true" tabindex="0"><span class="lslot lslot-tab"><img src="img/logos/logo-maxima.webp" alt="" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">М</span></span><span class="stbt"><b>МАКСИМА ФМ</b><span>Собственный эфир</span></span></button>
-      <button class="stb" type="button" role="tab" id="tab-humor" aria-controls="panel-humor" data-st="humor" style="--c:var(--st-hum)" aria-selected="false" tabindex="-1"><span class="lslot lslot-tab"><img src="img/logos/logo-humor.webp" alt="" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">Ю</span></span><span class="stbt"><b>ЮМОР ФМ</b><span>Сетевая · 3 города</span></span></button>
-      <button class="stb" type="button" role="tab" id="tab-energy" aria-controls="panel-energy" data-st="energy" style="--c:var(--st-enr)" aria-selected="false" tabindex="-1"><span class="lslot lslot-tab"><img src="img/logos/logo-energy.webp" alt="" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">E</span></span><span class="stbt"><b>ENERGY ФМ</b><span>Сетевая · 3 города</span></span></button>
-      <button class="stb" type="button" role="tab" id="tab-iskatel" aria-controls="panel-iskatel" data-st="iskatel" style="--c:var(--st-isk)" aria-selected="false" tabindex="-1"><span class="lslot lslot-tab"><img src="img/logos/logo-iskatel.webp" alt="" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">И</span></span><span class="stbt"><b>ИСКАТЕЛЬ</b><span>Сетевая · Бузулук</span></span></button>
+      <button class="stb on" type="button" role="tab" id="tab-maxima" aria-controls="panel-maxima" data-st="maxima" style="--c:var(--st-max)" aria-selected="true" tabindex="0"><span class="lslot lslot-tab"><img src="img/logos/logo-maxima.webp" width="128" height="50" alt="" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">М</span></span><span class="stbt"><b>МАКСИМА ФМ</b><span>Собственный эфир</span></span></button>
+      <button class="stb" type="button" role="tab" id="tab-humor" aria-controls="panel-humor" data-st="humor" style="--c:var(--st-hum)" aria-selected="false" tabindex="-1"><span class="lslot lslot-tab"><img src="img/logos/logo-humor.webp" width="50" height="50" alt="" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">Ю</span></span><span class="stbt"><b>ЮМОР ФМ</b><span>Сетевая · 3 города</span></span></button>
+      <button class="stb" type="button" role="tab" id="tab-energy" aria-controls="panel-energy" data-st="energy" style="--c:var(--st-enr)" aria-selected="false" tabindex="-1"><span class="lslot lslot-tab"><img src="img/logos/logo-energy.webp" width="60" height="50" alt="" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">E</span></span><span class="stbt"><b>ENERGY ФМ</b><span>Сетевая · 3 города</span></span></button>
+      <button class="stb" type="button" role="tab" id="tab-iskatel" aria-controls="panel-iskatel" data-st="iskatel" style="--c:var(--st-isk)" aria-selected="false" tabindex="-1"><span class="lslot lslot-tab"><img src="img/logos/logo-iskatel.webp" width="130" height="50" alt="" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">И</span></span><span class="stbt"><b>ИСКАТЕЛЬ</b><span>Сетевая · Бузулук</span></span></button>
     </div>
 
     <div class="carousel wide" id="portCar" tabindex="0" role="group" aria-roledescription="карусель" aria-label="Полное досье станции" data-rv>
@@ -311,11 +335,11 @@
         <div class="cslide panel on" data-p="maxima" id="panel-maxima" role="tabpanel" aria-labelledby="tab-maxima" style="--c:var(--st-max)">
           <div class="shero">
             <div class="shero-top">
-              <span class="lslot lslot-big"><img src="img/logos/logo-maxima.webp" alt="Максима ФМ" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">М</span></span>
+              <span class="lslot lslot-big"><img src="img/logos/logo-maxima.webp" width="164" height="64" alt="Максима ФМ" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">М</span></span>
               <span class="dtag">Флагман · собственный эфир 24/7</span>
             </div>
             <h3>МАКСИМА ФМ</h3>
-            <p class="ssl">«Твоя музыка. Твой город. Твоя Максима.»</p>
+            <p class="ssl">Твоё радио «Максима ФМ»</p>
             <div class="sfreq"><span class="fp"><b>100.2</b><span>Бузулук</span></span><span class="fp"><b>106.6</b><span>Сорочинск</span></span></div>
           </div>
           <div class="scols">
@@ -331,10 +355,10 @@
             </div>
           </div>
           <div class="excl">
-            <div class="et">◆ Только у «Максимы»</div>
+            <div class="et">◆ Только у радио «Максима ФМ»</div>
             <ul>
               <li><b>Своя сетка вещания.</b> Рекламный блок ставим в нужное время, а не подстраиваемся под федеральную сетку.</li>
-              <li><b>Три блока в час</b> — :10, :30 и :50. Чаще, чем на любой сетевой станции холдинга: больше контактов с одним слушателем.</li>
+              <li><b>Реклама выходит три раза в час</b> — на 10-й, 30-й и 50-й минутах. Это чаще, чем на любой сетевой станции: за час слушатель услышит вас трижды.</li>
               <li><b>Своя студия.</b> Ролик пишем и сводим сами, под звучание именно этой станции.</li>
             </ul>
           </div>
@@ -358,6 +382,7 @@
                     <p class="cnote">3 блока в час — максимальная частота контакта с брендом.</p>
                   </div>
                 </div>
+                <p class="cnote">Цифры на циферблате — минуты часа, на которых стартует рекламный блок.</p>
               </div>
               <div class="cc" style="--i:1">
                 <h5>Возраст аудитории</h5>
@@ -374,7 +399,7 @@
         <div class="cslide panel" data-p="humor" id="panel-humor" role="tabpanel" aria-labelledby="tab-humor" style="--c:var(--st-hum)">
           <div class="shero">
             <div class="shero-top">
-              <span class="lslot lslot-big"><img src="img/logos/logo-humor.webp" alt="Юмор ФМ" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">Ю</span></span>
+              <span class="lslot lslot-big"><img src="img/logos/logo-humor.webp" width="64" height="64" alt="Юмор ФМ" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">Ю</span></span>
               <span class="dtag">Сетевая станция · 3 города</span>
             </div>
             <h3>ЮМОР ФМ</h3>
@@ -416,9 +441,10 @@
                   <div>
                     <div class="ci" data-min="10"><i></i>:10 — 10-я минута</div>
                     <div class="ci" data-min="40"><i></i>:40 — 40-я минута</div>
-                    <p class="cnote">Сетевой тариф на 3 города — 40,50&nbsp;₽/сек.</p>
+                    <p class="cnote">Сетевой тариф на 3 города — 30,00&nbsp;₽/сек.</p>
                   </div>
                 </div>
+                <p class="cnote">Цифры на циферблате — минуты часа, на которых стартует рекламный блок.</p>
               </div>
               <div class="cc" style="--i:1">
                 <h5>Возраст аудитории</h5>
@@ -435,7 +461,7 @@
         <div class="cslide panel" data-p="energy" id="panel-energy" role="tabpanel" aria-labelledby="tab-energy" style="--c:var(--st-enr)">
           <div class="shero">
             <div class="shero-top">
-              <span class="lslot lslot-big"><img src="img/logos/logo-energy.webp" alt="Energy ФМ" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">E</span></span>
+              <span class="lslot lslot-big"><img src="img/logos/logo-energy.webp" width="77" height="64" alt="Energy ФМ" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">E</span></span>
               <span class="dtag">Сетевая станция · 3 города</span>
             </div>
             <h3>ENERGY ФМ</h3>
@@ -477,9 +503,10 @@
                   <div>
                     <div class="ci" data-min="15"><i></i>:15 — 15-я минута</div>
                     <div class="ci" data-min="40"><i></i>:40 — 40-я минута</div>
-                    <p class="cnote">Сетевой тариф на 3 города — 51,00&nbsp;₽/сек.</p>
+                    <p class="cnote">Сетевой тариф на 3 города — 34,00&nbsp;₽/сек.</p>
                   </div>
                 </div>
+                <p class="cnote">Цифры на циферблате — минуты часа, на которых стартует рекламный блок.</p>
               </div>
               <div class="cc" style="--i:1">
                 <h5>Возраст аудитории</h5>
@@ -496,7 +523,7 @@
         <div class="cslide panel" data-p="iskatel" id="panel-iskatel" role="tabpanel" aria-labelledby="tab-iskatel" style="--c:var(--st-isk)">
           <div class="shero">
             <div class="shero-top">
-              <span class="lslot lslot-big"><img src="img/logos/logo-iskatel.webp" alt="Искатель" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">И</span></span>
+              <span class="lslot lslot-big"><img src="img/logos/logo-iskatel.webp" width="166" height="64" alt="Искатель" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="badge" style="display:none">И</span></span>
               <span class="dtag">Сетевая станция · Бузулук</span>
             </div>
             <h3>ИСКАТЕЛЬ</h3>
@@ -541,6 +568,7 @@
                     <p class="cnote">Не более 3 минут рекламы в час — гарантированное внимание слушателя.</p>
                   </div>
                 </div>
+                <p class="cnote">Цифры на циферблате — минуты часа, на которых стартует рекламный блок.</p>
               </div>
               <div class="cc" style="--i:1">
                 <h5>Возраст аудитории</h5>
@@ -555,13 +583,12 @@
         </div>
 
       </div>
-      <button class="cnav prev" type="button" data-car="port" data-dir="-1" aria-label="Предыдущая станция"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-      <button class="cnav next" type="button" data-car="port" data-dir="1" aria-label="Следующая станция"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button class="cnav prev" type="button" data-dir="-1" aria-label="Предыдущая станция"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="cnav next" type="button" data-dir="1" aria-label="Следующая станция"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
     </div>
   </div>
 </section>
 
-<!-- GEOGRAPHY -->
 <section class="sec" id="geography" style="--sec:var(--info)">
   <div class="wrap">
     <div class="shead" data-rv>
@@ -613,11 +640,11 @@
 
             <g class="cities">
               <circle class="core" cx="303" cy="127" r="7"/>
-              <text class="cname" x="317" y="122">Бугуруслан</text><text class="cpop" x="317" y="139">~45 000</text>
+              <text class="cname" x="317" y="118">Бугуруслан</text><text class="cpop" x="317" y="142">~45 000</text>
               <circle class="core" cx="280" cy="320" r="7"/>
-              <text class="cname" x="294" y="315">Бузулук</text><text class="cpop" x="294" y="332">~85 000</text>
+              <text class="cname" x="294" y="311">Бузулук</text><text class="cpop" x="294" y="335">~85 000</text>
               <circle class="core" cx="400" cy="398" r="7"/>
-              <text class="cname" x="414" y="393">Сорочинск</text><text class="cpop" x="414" y="410">~28 000</text>
+              <text class="cname" x="414" y="389">Сорочинск</text><text class="cpop" x="414" y="413">~28 000</text>
             </g>
 
             <g class="dirg">
@@ -667,27 +694,47 @@
   </div>
 </section>
 
-<!-- ADVERTISERS -->
 <section class="sec alt" id="advertisers" style="--sec:var(--amber2)">
   <div class="wrap">
     <div class="shead" data-rv>
       <span class="eyebrow">Рекламодателям</span>
       <h2 class="h2">Рекламные <span class="acc">возможности</span></h2>
-      <p class="lead">Прайс-лист действует с 1 апреля 2026 г. Все цены — без НДС и не являются публичной офертой.</p>
+      <p class="lead">Прайс-лист действует с 1 декабря 2026 г. Все цены — без НДС и не являются публичной офертой.</p>
     </div>
 
     <div data-rv>
       <div class="h3row"><h3 class="h3">Базовые тарифы</h3><span class="pill">1 частота</span></div>
       <p class="lead" style="margin-top:8px">Стоимость за 1 секунду звучания.</p>
+      <!-- Цены = официальный прайс от 01.12.2026, умноженный на 2 -->
       <div class="tw">
         <table>
           <thead><tr><th>Период</th><th>Время</th><th>Стоимость секунды</th></tr></thead>
           <tbody>
-            <tr><td data-th="Период"><span class="per"><i style="background:linear-gradient(180deg,var(--amber2),var(--amber))"></i>Прайм-тайм</span></td><td data-th="Время" class="tme">07:00–09:00 · 12:00–14:00 · 16:30–19:00</td><td data-th="Секунда"><b class="price">22,50&nbsp;₽</b></td></tr>
-            <tr><td data-th="Период"><span class="per"><i style="background:linear-gradient(180deg,var(--prim),var(--prim2))"></i>День / вечер</span></td><td data-th="Время" class="tme">09:00–12:00 · 14:00–16:30 · 19:00–24:00</td><td data-th="Секунда"><b class="price">18,00&nbsp;₽</b></td></tr>
-            <tr><td data-th="Период"><span class="per"><i style="background:var(--ink3)"></i>Ночь</span></td><td data-th="Время" class="tme">24:00–07:00</td><td data-th="Секунда"><b class="price">6,00&nbsp;₽</b></td></tr>
+            <tr><td data-th="Период"><span class="per"><i style="background:linear-gradient(180deg,var(--amber2),var(--amber))"></i>Прайм-тайм</span></td><td data-th="Время" class="tme">07:00–09:30 · 12:00–14:00 · 16:30–20:00</td><td data-th="Секунда"><b class="price">16,00&nbsp;₽</b></td></tr>
+            <tr><td data-th="Период"><span class="per"><i style="background:linear-gradient(180deg,var(--prim),var(--prim2))"></i>День / вечер</span></td><td data-th="Время" class="tme">09:30–12:00 · 14:00–16:30 · 20:00–24:00</td><td data-th="Секунда"><b class="price">13,00&nbsp;₽</b></td></tr>
+            <tr><td data-th="Период"><span class="per"><i style="background:var(--ink3)"></i>Ночь</span></td><td data-th="Время" class="tme">24:00–07:00</td><td data-th="Секунда"><b class="price">5,00&nbsp;₽</b></td></tr>
           </tbody>
         </table>
+      </div>
+
+      <div class="dayrule">
+        <div class="dr-bar">
+          <span class="seg n" style="--a:0%;--b:29.1667%"></span>
+          <span class="seg p" style="--a:29.1667%;--b:39.5833%"></span>
+          <span class="seg d" style="--a:39.5833%;--b:50%"></span>
+          <span class="seg p" style="--a:50%;--b:58.3333%"></span>
+          <span class="seg d" style="--a:58.3333%;--b:68.75%"></span>
+          <span class="seg p" style="--a:68.75%;--b:83.3333%"></span>
+          <span class="seg d" style="--a:83.3333%;--b:100%"></span>
+          <span class="dr-now" id="drNow"></span>
+        </div>
+        <div class="dr-scale"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+        <div class="dr-leg">
+          <span><i class="lp"></i>прайм-тайм</span>
+          <span><i class="ld"></i>день / вечер</span>
+          <span><i class="ln2"></i>ночь</span>
+        </div>
+        <p class="dr-cap" id="drCap">Сейчас —:— · ближайший рекламный блок на «Максиме» через —:—</p>
       </div>
     </div>
 
@@ -698,61 +745,21 @@
         <table>
           <thead><tr><th>Станция</th><th>Города</th><th>Частоты</th><th>Тариф</th></tr></thead>
           <tbody>
-            <tr><td data-th="Станция"><span class="per"><i style="background:var(--st-enr)"></i>Energy ФМ</span></td><td data-th="Города">3 города</td><td data-th="Частоты" class="tme">103.3 · 104.6 · 106.1</td><td data-th="Тариф"><b class="price">51,00&nbsp;₽/сек</b></td></tr>
-            <tr><td data-th="Станция"><span class="per"><i style="background:var(--st-hum)"></i>Юмор ФМ</span></td><td data-th="Города">3 города</td><td data-th="Частоты" class="tme">103.8 · 105.4 · 102.9</td><td data-th="Тариф"><b class="price">40,50&nbsp;₽/сек</b></td></tr>
-            <tr><td data-th="Станция"><span class="per"><i style="background:var(--st-max)"></i>Максима ФМ</span></td><td data-th="Города">2 города</td><td data-th="Частоты" class="tme">100.2 · 106.6</td><td data-th="Тариф"><b class="price">27,00&nbsp;₽/сек</b></td></tr>
+            <tr><td data-th="Станция"><span class="per"><i style="background:var(--st-enr)"></i>Energy ФМ</span></td><td data-th="Города">3 города</td><td data-th="Частоты" class="tme">103.3 · 104.6 · 106.1</td><td data-th="Тариф"><b class="price">34,00&nbsp;₽/сек</b></td></tr>
+            <tr><td data-th="Станция"><span class="per"><i style="background:var(--st-hum)"></i>Юмор ФМ</span></td><td data-th="Города">3 города</td><td data-th="Частоты" class="tme">103.8 · 105.4 · 102.9</td><td data-th="Тариф"><b class="price">30,00&nbsp;₽/сек</b></td></tr>
+            <tr><td data-th="Станция"><span class="per"><i style="background:var(--st-max)"></i>Максима ФМ</span></td><td data-th="Города">2 города</td><td data-th="Частоты" class="tme">100.2 · 106.6</td><td data-th="Тариф"><b class="price">18,00&nbsp;₽/сек</b></td></tr>
           </tbody>
         </table>
       </div>
     </div>
 
-    <!-- Цены ×3 — временно, до решения директора по прайсу -->
-    <div class="pkline" data-rv>
-      <span class="pkcap">Пакеты · ролик 20 сек · 1 частота · 4 выхода в день</span>
-      <ul>
-        <li><span>Старт · 4 дня</span><b>7&nbsp;200&nbsp;₽</b></li>
-        <li><span>Неделя · 7 дней</span><b>10&nbsp;920&nbsp;₽</b></li>
-        <li><span>Полумесяц · 14 дней</span><b>20&nbsp;160&nbsp;₽</b></li>
-        <li><span>Месяц · 30 дней</span><b>36&nbsp;000&nbsp;₽</b></li>
-      </ul>
-    </div>
-
     <div class="ctaline" data-rv>
-      <span>Не знаете, что выбрать? Свяжитесь — подберём пакет под задачу и бюджет.</span>
-      <a class="btn bg sm" href="#contacts" data-contact data-ctx="Подбор пакета">Связаться с нами</a>
+      <span>Не знаете, что выбрать? Свяжитесь — подберём станцию и время выхода под задачу и бюджет.</span>
+      <a class="btn bg sm" href="#contacts" data-contact data-ctx="Подбор размещения">Связаться с нами</a>
     </div>
-
-    <a class="pricelink" href="price.html" data-rv>
-      <span class="pl-ic" aria-hidden="true">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
-      </span>
-      <span class="pl-tx">
-        <b>Полный прайс-лист</b>
-        <span>Что входит в пакеты, спецпредложения для местных, коэффициенты и условия размещения. Для агентств — базовые ставки и порядок работы.</span>
-      </span>
-      <span class="pl-go">Открыть →</span>
-    </a>
-    <p class="cnote" style="margin-top:8px">Открывается в браузере — скачивать ничего не нужно.</p>
   </div>
 </section>
 
-<!-- RESULT -->
-<section class="sec alt" id="result" style="--sec:var(--ok)">
-  <div class="wrap">
-    <div class="shead" data-rv>
-      <span class="eyebrow">Честно о результате</span>
-      <h2 class="h2">Радио — это <span class="acc">долгая игра</span></h2>
-      <p class="lead">Узнаваемость строится повтором. Вот как это работает по неделям.</p>
-    </div>
-    <div class="longgame two">
-      <div class="lgc" style="--lc2:var(--amber2)" data-rv><div class="wk">Недели 1–4</div><b>Первые касания и узнаваемость</b><p>Слушатель встречает название 2–4 раза: лёгкое любопытство, «что-то знакомое». К концу первого месяца мелодия и фраза запомнились — появляются первые «слышал вас по радио» от клиентов.</p></div>
-      <div class="lgc" style="--lc2:var(--ok);--i:1" data-rv><div class="wk">Месяц 2 и далее</div><b>Стабильный поток</b><p>Бренд стал частью городской звуковой среды. Новые кампании усиливают прежние, а не начинают с нуля.</p></div>
-    </div>
-    <div class="honest" data-rv>Радио продаёт частотой контакта: чем чаще человек слышит название, тем спокойнее к нему относится. Хотите пример под вашу нишу — свяжитесь с нами, расскажем по похожим кампаниям.</div>
-  </div>
-</section>
-
-<!-- CONTACTS -->
 <section class="sec" id="contacts" style="--sec:var(--prim2)">
   <div class="wrap">
     <div class="shead" data-rv>
@@ -762,20 +769,21 @@
     <div class="ctg">
       <div class="ct" data-rv>
         <h4>Отдел рекламы</h4>
-        <div class="ln"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a12.5 12.5 0 0 0 6 6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><a href="tel:+79228751110">+7&nbsp;(922)&nbsp;875-11-10</a></div>
-        <div class="ln"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg><a href="https://t.me/Alex_Bird_PH" target="_blank" rel="noopener">@Alex_Bird_PH</a></div>
+        <div class="ln"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a12.5 12.5 0 0 0 6 6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><a href="tel:+79228751110">+7&nbsp;(922)&nbsp;875-11-10</a><span class="role">главный редактор</span></div>
+        <div class="ln"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 16V8l4 5 4-5v8"/></svg><a href="tel:+79228393022">+7&nbsp;(922)&nbsp;839-30-22</a><span class="role">коммерческий директор · MAX</span></div>
+        <div class="ln"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg><a href="https://t.me/Alex_Bird_PH" target="_blank" rel="noopener">@Alex_Bird_PH</a><span class="role">Telegram</span></div>
         <div class="ln"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:radio56@bk.ru">radio56@bk.ru</a></div>
         <div class="hrs">Мы ответим в рабочее время: Пн–Пт, 9:00–18:00</div>
       </div>
       <div class="ct" data-rv style="--i:1">
         <h4>Реквизиты для документов</h4>
         <p style="margin-top:12px;font-size:14px;color:var(--ink)"><b>ООО «Радио 56»</b></p>
-        <p style="margin-top:6px;font-size:13px;color:var(--ink2)">ИНН 7726581710 · ОГРН 1077762658577<br>Лицензия Роскомнадзора № Л033-00114-77/00062730</p>
+        <p style="margin-top:6px;font-size:13px;color:var(--ink2)">ИНН 7726581710 · ОГРН 1077762658577<br>Лицензия Роскомнадзора № Л030-00114-77/00070260</p>
         <div class="hrs">Юридический адрес — в договорах и закрывающих документах.</div>
       </div>
       <div class="ct" data-rv style="--i:2">
         <h4>Формат работы</h4>
-        <p style="margin-top:12px;font-size:14px;color:var(--ink2)">Работаем без офиса: созваниваемся онлайн, принимаем заявки по почте, в Telegram и по телефону.</p>
+        <p style="margin-top:12px;font-size:14px;color:var(--ink2)">Работаем без офиса: созваниваемся онлайн, принимаем заявки по почте, в MAX, Telegram и по телефону.</p>
         <div class="hrs">Бузулук · Бугуруслан · Сорочинск и районы</div>
       </div>
     </div>
@@ -808,7 +816,8 @@
       <div>
         <div class="fh">Контакты</div>
         <div class="fl">
-          <a href="tel:+79228751110">+7&nbsp;(922)&nbsp;875-11-10</a>
+          <a href="tel:+79228751110">+7&nbsp;(922)&nbsp;875-11-10 · гл.&nbsp;редактор</a>
+          <a href="tel:+79228393022">+7&nbsp;(922)&nbsp;839-30-22 · ком.&nbsp;директор (MAX)</a>
           <a href="https://t.me/Alex_Bird_PH" target="_blank" rel="noopener">Telegram · @Alex_Bird_PH</a>
           <a href="mailto:radio56@bk.ru">radio56@bk.ru</a>
           <span>Пн–Пт, 9:00–18:00</span>
@@ -820,8 +829,7 @@
           <a href="#stations">Станции и частоты</a>
           <a href="#geography">География вещания</a>
           <a href="#advertisers">Рекламные возможности</a>
-          <a href="price.html">Полный прайс-лист</a>
-          <a href="#result">Честно о результате</a>
+          <a href="#contacts">Контакты и реквизиты</a>
         </div>
       </div>
     </div>
@@ -836,23 +844,27 @@
   </div>
 </footer>
 
-<div class="cpop" id="cpop" role="dialog" aria-label="Способы связи" hidden>
-  <div class="cpop-h">
-    <span class="cpop-t">Связаться с нами</span>
-    <button class="cpop-x" id="cpopX" type="button" aria-label="Закрыть">
+<div class="chpop" id="cpop" role="dialog" aria-label="Способы связи" hidden>
+  <div class="chpop-h">
+    <span class="chpop-t">Связаться с нами</span>
+    <button class="chpop-x" id="cpopX" type="button" aria-label="Закрыть">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
     </button>
   </div>
-  <span class="cpop-ctx" id="cpopCtx"></span>
-  <a class="cpop-i" id="cpopTel" href="tel:+79228751110">
+  <span class="chpop-ctx" id="cpopCtx"></span>
+  <a class="chpop-i" id="cpopTel" href="tel:+79228751110">
     <i aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h3l1.5 4-2 1.4a12.5 12.5 0 0 0 6 6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg></i>
-    <span><b>Позвонить</b><em>+7 (922) 875-11-10</em></span>
+    <span><b>Позвонить</b><em>+7 (922) 875-11-10 · главный редактор</em></span>
   </a>
-  <a class="cpop-i" id="cpopTg" href="https://t.me/Alex_Bird_PH" target="_blank" rel="noopener">
+  <a class="chpop-i" id="cpopMax" href="tel:+79228393022">
+    <i aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 16V8l4 5 4-5v8"/></svg></i>
+    <span><b>Написать в MAX</b><em>+7 (922) 839-30-22 · коммерческий директор</em></span>
+  </a>
+  <a class="chpop-i" id="cpopTg" href="https://t.me/Alex_Bird_PH" target="_blank" rel="noopener">
     <i aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg></i>
     <span><b>Написать в Telegram</b><em>@Alex_Bird_PH</em></span>
   </a>
-  <a class="cpop-i" id="cpopMail" href="mailto:radio56@bk.ru">
+  <a class="chpop-i" id="cpopMail" href="mailto:radio56@bk.ru">
     <i aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg></i>
     <span><b>Отправить письмо</b><em>radio56@bk.ru</em></span>
   </a>
