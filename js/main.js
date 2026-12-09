@@ -14,6 +14,7 @@ var MAIL='radio56@bk.ru';
 var NAME={maxima:'Максима ФМ',energy:'Радио Энерджи',humor:'Юмор ФМ',iskatel:'Искатель'};
 var FREQ={maxima:'100.2',energy:'103.3',humor:'103.8',iskatel:'106.8'};
 var CITIES={maxima:2,energy:3,humor:3,iskatel:1};
+var BLOCKS={maxima:[10,30,50],energy:[15,40],humor:[10,40],iskatel:[19,45]};
 var CVAR={maxima:'--st-max',energy:'--st-enr',humor:'--st-hum',iskatel:'--st-isk'};
 var ORDER=['maxima','energy','humor','iskatel'];
 var CV={};
@@ -297,6 +298,7 @@ function selectSt(id,dir){
     lockName($('.doss.on:not([data-clone]) .dname'));
     lockName($('.panel.on:not([data-clone]) h3'));
     eqList.forEach(function(o){if(o.id===id){o.vals=[];}});
+    tickDayRule();
   }
   guard(sizeEq);
   if(!animOK()){drawStatic();}
@@ -506,22 +508,31 @@ guard(function(){
   setInterval(tick,30000);
 });
 
-guard(function(){
+function tickDayRule(){
   var now=$('#drNow'),cap=$('#drCap');
   if(!now||!cap){return;}
-  function tick(){
-    var d=new Date(),h=d.getHours(),m=d.getMinutes(),s=d.getSeconds();
-    var mins=h*60+m;
-    now.style.left=((mins+s/60)/1440*100).toFixed(3)+'%';
-    var tariff=(mins<420)?'Ночь':(((mins>=420&&mins<570)||(mins>=720&&mins<840)||(mins>=990&&mins<1200))?'Прайм-тайм':'День / вечер');
-    var next=null,addH=0,cand=[10,30,50];
-    for(var i=0;i<cand.length;i++){if(cand[i]>m){next=cand[i];break;}}
-    if(next===null){next=10;addH=1;}
-    var dt=(next-m)*60-s+addH*3600;
-    cap.innerHTML='Сейчас <b>'+pad(h)+':'+pad(m)+':'+pad(s)+'</b> · тариф «'+tariff+'» · ближайший блок на «Максиме» через <b>'+pad(Math.floor(dt/60))+':'+pad(dt%60)+'</b>';
+  var d=new Date(),h=d.getHours(),m=d.getMinutes(),s=d.getSeconds();
+  var mins=h*60+m;
+  now.style.left=((mins+s/60)/1440*100).toFixed(3)+'%';
+  var tariff=(mins<420)?'Ночь':(((mins>=420&&mins<570)||(mins>=720&&mins<840)||(mins>=990&&mins<1200))?'Прайм-тайм':'День / вечер');
+  var stName=NAME[sel]||'Максима ФМ';
+  var stColor=CV[sel]||colorOf('--st-max');
+  var blocks=BLOCKS[sel]||[10,30,50];
+  var next=null,addH=0;
+  for(var i=0;i<blocks.length;i++){if(blocks[i]>m){next=blocks[i];break;}}
+  if(next===null){next=blocks[0];addH=1;}
+  var dt=(next-m)*60-s+addH*3600;
+  var inBlock=false;
+  blocks.forEach(function(b){if(mins>=b&&mins<b+3){inBlock=true;}});
+  if(inBlock){
+    cap.innerHTML='Сейчас <b>'+pad(h)+':'+pad(m)+':'+pad(s)+'</b> · тариф «'+tariff+'» · блок на <b style="color:'+stColor+'">'+stName+'</b> идёт сейчас, следующий через <b>'+pad(Math.floor(dt/60))+':'+pad(dt%60)+'</b>';
+  }else{
+    cap.innerHTML='Сейчас <b>'+pad(h)+':'+pad(m)+':'+pad(s)+'</b> · тариф «'+tariff+'» · ближайший блок на <b style="color:'+stColor+'">'+stName+'</b> через <b>'+pad(Math.floor(dt/60))+':'+pad(dt%60)+'</b>';
   }
-  tick();
-  setInterval(tick,1000);
+}
+guard(function(){
+  tickDayRule();
+  setInterval(tickDayRule,1000);
 });
 
 guard(function(){

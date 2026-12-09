@@ -300,7 +300,7 @@ details.fold>summary:hover{color:var(--prim)}
 .msvg .bnd{fill:none;stroke:var(--ink3);stroke-width:1.6;stroke-dasharray:4 6;stroke-opacity:.7}
 .msvg .hway{fill:none;stroke:var(--amber2);stroke-width:3.4;stroke-opacity:.9;stroke-linecap:round}
 .msvg .draw{transition:stroke-dashoffset 1.5s var(--e-out)}
-.msvg .zone{fill:color-mix(in srgb,var(--prim) 9%,transparent);stroke:var(--prim);stroke-width:1.5;stroke-dasharray:7 5;stroke-opacity:.6;transform-box:fill-box;transform-origin:center;transition:opacity var(--t-long) var(--e-out),transform var(--t-long) var(--e-out)}
+.msvg .zone{fill:rgba(15,76,129,0.09);stroke:rgba(15,76,129,0.6);stroke-width:1.5;stroke-dasharray:7 5;transform-box:fill-box;transform-origin:center;transition:opacity var(--t-long) var(--e-out),transform var(--t-long) var(--e-out)}
 @keyframes ripple{0%{transform:scale(1);opacity:0}4%{opacity:.45}30%{transform:scale(10);opacity:0}100%{transform:scale(10);opacity:0}}
 .msvg .wave{fill:none;stroke:var(--prim);stroke-width:1.5;vector-effect:non-scaling-stroke;transform-box:fill-box;transform-origin:center;opacity:0;animation:ripple 9s linear infinite;animation-delay:calc(var(--k,0)*.55s + var(--cd,0s));animation-play-state:paused}
 .msvg.drawn.waves-on .wave{animation-play-state:running}
@@ -333,15 +333,21 @@ details.fold>summary:hover{color:var(--prim)}
 .mlgd i{width:10px;height:10px;border-radius:50%;flex:0 0 auto;display:block}
 .mnote{margin-top:13px;padding:14px 16px;border-radius:14px;font-size:12.5px;color:var(--ink2);background:color-mix(in srgb,var(--warn) 8%,var(--card));border:1px solid color-mix(in srgb,var(--warn) 32%,var(--line));display:flex;gap:11px;align-items:flex-start}
 .ccards{display:flex;flex-direction:column;gap:11px}
-.ccard{padding:16px;border-radius:16px;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh);width:100%}
+.ccard{padding:16px;border-radius:16px;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh);width:100%;scroll-margin-top:calc(var(--nav) + 24px)}
 .cct{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.cct b{font-family:var(--fd);font-size:17px;font-weight:600}
-.cct span{font-family:var(--fm);font-size:12px;color:var(--prim)}
+.city-h3{font-family:var(--fd);font-weight:700;font-size:15px;margin:0;line-height:1.15;color:var(--ink);display:flex;flex-wrap:wrap;align-items:baseline;gap:4px}
+.city-pre{font-size:10px;font-weight:600;color:var(--ink3);text-transform:uppercase;letter-spacing:.04em}
+.city-name{font-size:17px}
+.city-pop{font-family:var(--fm);font-size:12px;color:var(--prim)}
 .csum{margin-top:8px;font-size:12px;color:var(--ink2)}
 .csum b{color:var(--ink);font-family:var(--fm)}
 .ccf{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
 .cf{display:flex;align-items:center;gap:6px;font-family:var(--fm);font-size:11px;color:var(--ink2);padding:5px 9px;border-radius:8px;background:var(--card2);border:1px solid var(--line)}
 .cf i{width:7px;height:7px;border-radius:50%;background:var(--c);display:block}
+.city-jump{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.cj-cap{font-family:var(--fm);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+.cj-chip{font-family:var(--fm);font-size:11px;padding:5px 11px;border-radius:99px;border:1px solid var(--line2);color:var(--ink2);background:var(--card);transition:border-color var(--t-mid),color var(--t-mid);text-decoration:none}
+.cj-chip:hover{border-color:var(--prim);color:var(--prim)}
 .tw{overflow-x:auto;border-radius:16px;border:1px solid var(--line);margin-top:16px}
 table{width:100%;border-collapse:collapse;min-width:520px}
 th,td{padding:12px 15px;text-align:left;border-bottom:1px solid var(--line);font-size:13.5px;background:var(--card)}
@@ -523,6 +529,10 @@ footer{position:relative;z-index:2;border-top:1px solid var(--line);margin-top:c
 .dots i{width:6px;height:6px}
 .ctaline{flex-direction:column;align-items:stretch;gap:10px}
 .ctaline .btn{width:100%}
+.city-jump{margin-bottom:10px}
+.cj-chip{font-size:10px;padding:4px 9px}
+.city-h3{font-size:14px}
+.city-name{font-size:15px}
 }
 @media(max-width:560px){
 .selbox{padding:13px;border-radius:20px}
